@@ -76,6 +76,10 @@ var markup = [
 "  padding: 25px 54px 34px;",
 "}",
 "#chapter305-deep-sort [hidden] { display: none !important; }",
+"#chapter305-deep-sort .scroll-controls { flex: none; display: flex; align-items: center; gap: 14px; padding: 6px 18px; background: #edf0e5; border-top: 1px solid #9eafa3; }",
+"#chapter305-deep-sort .scroll-progress { flex: 1; min-width: 0; height: 10px; accent-color: #245545; }",
+"#chapter305-deep-sort .scroll-controls button { min-width: 124px; min-height: 48px; padding: 4px 15px; background: #245545; color: white; font-size: 20px; font-weight: bold; }",
+"#chapter305-deep-sort .scroll-controls button:disabled { background: #dfe6de; color: #5c6a62; cursor: default; }",
 "#chapter305-deep-sort h1 { margin: 0 0 20px; font-size: 39px; line-height: 1.35; }",
 "#chapter305-deep-sort h2 { margin: 32px 0 8px; font-size: 27px; }",
 "#chapter305-deep-sort p { margin: 0 0 17px; }",
@@ -347,6 +351,11 @@ var markup = [
 "<button type=\"button\" id=\"chapter305-research-done\" disabled>調べ物を終える</button>",
 "</section>",
 "</div>",
+"<footer class=\"scroll-controls\" hidden>",
+"<progress class=\"scroll-progress\" max=\"100\" value=\"0\" aria-label=\"ページの閲覧位置\"></progress>",
+"<button type=\"button\" data-scroll-up aria-label=\"本文を上へスクロール\">↑</button>",
+"<button type=\"button\" data-scroll-down aria-label=\"本文を下へスクロール\">↓</button>",
+"</footer>",
 "</div>",
 "<p class=\"reader-hint\" role=\"status\" hidden></p>",
 "</div>"
@@ -356,6 +365,10 @@ layer.css("z-index", 9999999).append(markup).show();
 var root = document.getElementById("chapter305-deep-sort");
 var reader = root.querySelector(".reader");
 var scroll = root.querySelector(".scroll");
+var scrollControls = root.querySelector(".scroll-controls");
+var progress = root.querySelector(".scroll-progress");
+var scrollUp = root.querySelector("[data-scroll-up]");
+var scrollDown = root.querySelector("[data-scroll-down]");
 var views = root.querySelectorAll("[data-view]");
 var pictures = root.querySelectorAll("[data-picture]");
 var readerTitle = root.querySelector("[data-reader-title]");
@@ -403,8 +416,13 @@ hint.hidden = false;
 }, 8000);
 }
 function checkArticleEnd() {
-finish.disabled = current !== "asteria" ||
-scroll.scrollTop + scroll.clientHeight < scroll.scrollHeight - 2;
+var maxScroll = Math.max(0, scroll.scrollHeight - scroll.clientHeight);
+var position = Math.min(maxScroll, Math.max(0, scroll.scrollTop));
+var atEnd = position >= maxScroll - 2;
+finish.disabled = current !== "asteria" || !atEnd;
+scrollUp.disabled = position <= 2;
+scrollDown.disabled = atEnd;
+progress.value = atEnd ? 100 : 100 * position / maxScroll;
 }
 function showPage(page) {
 current = page;
@@ -419,6 +437,8 @@ pictures[i].hidden = pictures[i].getAttribute("data-picture") !== page;
 for (var j = 0; j < views.length; j += 1) {
 views[j].hidden = views[j].getAttribute("data-view") !== page;
 }
+scrollControls.hidden = true;
+scrollControls.hidden = reader.hidden || scroll.scrollHeight <= scroll.clientHeight + 2;
 scroll.scrollTop = 0;
 if (!reader.hidden && !paused) scroll.focus();
 checkArticleEnd();
@@ -447,6 +467,13 @@ event.stopPropagation();
 if (closing || paused) return;
 var button = event.target.closest("button");
 if (!button || !root.contains(button) || button.disabled) return;
+if (button === scrollUp || button === scrollDown) {
+var step = Math.max(1, Math.floor(scroll.clientHeight * 0.8));
+scroll.scrollTop += button === scrollDown ? step : -step;
+checkArticleEnd();
+scheduleHint();
+return;
+}
 if (button === finish) {
 checkArticleEnd();
 if (finish.disabled) return;
