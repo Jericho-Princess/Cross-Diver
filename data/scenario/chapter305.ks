@@ -885,7 +885,7 @@ event.preventDefault();
 [name_clear]
 
 [tb_start_text mode=1 ]
-彼女は今日会った時に、「あとでメッセージを送る」と言っていたが…。[r]まだ何も来ていないようだ。[p]
+彼女は今日会った時に、「あとでメッセージを送る」と言っていたが…[r]まだ何も来ていないようだ。[p]
 [_tb_end_text]
 
 [tb_image_hide  time="1000"  ]
@@ -945,8 +945,7 @@ event.preventDefault();
 [_tb_end_text]
 
 [stopbgm  time="2000"  fadeout="true"  ]
-[name_clear]
-
+[tb_hide_message_window  ]
 [bg  storage="black-screen.png"  time="1000"  method="crossfade"  wait="true"  ]
 [if exp="f.ch3_chifuyu_call === 0"]
 
@@ -1357,7 +1356,7 @@ TYRANO.kag.ftag.startTag("jump", {storage: "chapter305.ks", target: "*Message"})
 
 [tb_start_text mode=1 ]
 いつかは触れてみたい領域だと思ってるわ。[p]
-あ、やば…明日起きれないかも…もう寝るね。[r]今日も寝る前にストレッチしないと…。[p]
+あ、やば…明日起きれないかも…もう寝るね。[r]今日も寝る前にストレッチしないと…[p]
 [_tb_end_text]
 
 [name_you]
