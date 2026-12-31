@@ -509,8 +509,6 @@ TYRANO.kag.layer.getFreeLayer().find(".ch311_locked")
 
 *logos1
 
-[set_bad_choice_color]
-
 [name_scure]
 
 [tb_start_text mode=4 ]
@@ -729,8 +727,6 @@ TYRANO.kag.layer.getFreeLayer().find(".ch311_locked")
 *logos3
 
 [chara_mod  name="糸切の悪霊"  time="200"  cross="true"  storage="chara/15/scure-raged.png"  ]
-[set_bad_choice_color]
-
 [name_scure]
 
 [tb_start_text mode=4 ]
@@ -825,8 +821,6 @@ TYRANO.kag.layer.getFreeLayer().find(".ch311_locked")
 *logos4
 
 [chara_mod  name="糸切の悪霊"  time="200"  cross="true"  storage="chara/15/scure-raged.png"  ]
-[set_bad_choice_color]
-
 [name_scure]
 
 [tb_start_text mode=4 ]
