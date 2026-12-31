@@ -13,7 +13,7 @@
 そして、そこには数人の人が集まっていた。[p]
 [_tb_end_text]
 
-[name_someone]
+[name_unknown]
 
 [tb_start_text mode=1 ]
 よし、わかりました！！それじゃあもう最後なんで、今日はもうアレをやりますね！？[p]
@@ -25,7 +25,7 @@
 １人の男がストリートパフォーマンスをしている。[p]
 [_tb_end_text]
 
-[name_someone]
+[name_unknown]
 
 [tb_start_text mode=1 ]
 今日はね、ボールじゃなくてナイフでやってますからね？[r]危ないから下がってくださいよね？[p]
@@ -45,7 +45,7 @@
 ナイフが次々と宙に舞い、それぞれがキラリと光を反射させていた。[p]
 [_tb_end_text]
 
-[name_someone]
+[name_unknown]
 
 [tb_start_text mode=1 ]
 よしよし、良い調子だ…今ですね…７本の…それでここから…[p]
@@ -63,7 +63,7 @@
 [wait  time="1500"  ]
 [playse  volume="100"  time="1000"  buf="0"  storage="knife-drop.mp3"  ]
 [bg  time="0"  method="crossfade"  storage="arcade-aoharu-2.png"  ]
-[name_someone]
+[name_unknown]
 
 [tb_start_text mode=1 ]
 あ、ヤバい！！[p]
@@ -77,7 +77,7 @@
 
 [place_bg storage="arcade-aoharu-3.png"]
 
-[name_someone]
+[name_unknown]
 
 [tb_start_text mode=1 ]
 あ、大丈夫ですよ！！危なくないよ！！刃付けしてないナイフなんですよ！！[r]賃貸でも練習できるように配慮してるんですよ！！[p]
@@ -91,7 +91,7 @@
 そして彼のパフォーマンスは終了した。[p]
 [_tb_end_text]
 
-[name_someone]
+[name_unknown]
 
 [tb_start_text mode=1 ]
 次回は１００％成功するんで、また見に来てくださいね！！[p]
