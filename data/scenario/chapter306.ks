@@ -221,5 +221,6 @@ advance();
 さて…行くか。[p]
 [_tb_end_text]
 
+[playse  volume="100"  time="1000"  buf="0"  storage="front-door-open.mp3"  ]
 [tb_image_hide  time="1000"  ]
 [jump  storage="chapter307.ks"  target=""  ]
