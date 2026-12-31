@@ -3,7 +3,7 @@
 [call  storage="system/_chapter_init.ks"  target=""  ]
 [place_title text="＜祈りの丘＞公園"]
 
-[playbgm  volume="45"  time="2000"  loop="true"  storage="終焉の音.mp3"  fadein="true"  ]
+[playbgm  volume="45"  time="2000"  loop="true"  storage="Sound-of-Doom.mp3"  fadein="true"  ]
 [place_bg storage="prayers-park.png"]
 
 [name_you]
@@ -13,11 +13,11 @@
 （ダイブはどうなった…？ノダさんは…？）[p]
 [_tb_end_text]
 
-[chara_show  name="ノダ"  time="1000"  wait="true"  storage="chara/9/noda-8.png"  width="586"  height="870"  left="353"  top="40"  reflect="false"  ]
+[chara_show  name="ノダ"  time="1000"  wait="true"  storage="chara/9/noda-8.png"  width="586"  height="870"  left="371"  top="79"  reflect="false"  ]
 [name_noda]
 
 [tb_start_text mode=1 ]
-あぁ…うぅ…。[p]
+あぁ…うぅ…[p]
 [_tb_end_text]
 
 [name_you]
@@ -29,7 +29,7 @@
 [name_noda]
 
 [tb_start_text mode=1 ]
-あぁ…大丈夫だよ…ウトウトして、嫌な夢を少し見ちゃってね…。[p]
+あぁ…大丈夫だよ…ウトウトして、嫌な夢を少し見ちゃってね…[p]
 ごめんね…今日は少し飲みすぎちゃったみたいだ。[p]
 今日は帰るよ。ありがとね…じゃあね。[p]
 [_tb_end_text]
@@ -45,7 +45,7 @@
 
 [tb_start_text mode=1 ]
 ノダさんは神様に出会えたのかもしれない。[r]しかし、それを受け入れることができず、拒んでしまった。[p]
-神様が来てくれたら、すべてうまくいく。その人は救われる。[r]俺はそう考えていた…。[p]
+神様が来てくれたら、すべてうまくいく。その人は救われる。[r]俺はそう考えていた…[p]
 しかし…今回はそうならなかった。[p]
 [_tb_end_text]
 
@@ -54,7 +54,7 @@
 [tb_start_text mode=1 ]
 （俺のしたことは間違いだったのか…？）[r]（ただ彼の心の傷を抉ってしまっただけだったのか…？）[p]
 （俺がやったことは、あの悪霊と何も変わらないのか…？）[p]
-今日はもう帰ろう…体力も限界だ…。[p]
+今日はもう帰ろう…体力も限界だ…[p]
 [_tb_end_text]
 
 [stopbgm  time="2000"  fadeout="true"  ]
@@ -71,13 +71,13 @@
 [name_clear]
 
 [tb_start_text mode=1 ]
-もし自分があの時、ダイブをしなかったら…。[p]
+もし自分があの時、ダイブをしなかったら…[p]
 彼がいつか神様と出会えた時に、[r]神様を拒絶せずにちゃんと受け入れていたのではないか？[p]
-もし自分があの時、ダイブをしなかったら…。[p]
+もし自分があの時、ダイブをしなかったら…[p]
 彼の心は平安に満ちたまま、[r]邪魔されずに＜今＞を楽しむことができたはずではないか？[p]
-もし自分があの時、ダイブをしなかったら…。[p]
+もし自分があの時、ダイブをしなかったら…[p]
 彼は今必要な歩みや回復の道を、ゆっくりと歩めていたのではないか？[p]
-もし自分がこの世界にいなければ…。[p]
+もし自分がこの世界にいなければ…[p]
 …。[p]
 [_tb_end_text]
 
@@ -214,16 +214,17 @@
 [name_hanafusa]
 
 [tb_start_text mode=1 ]
-…それから私は病気で視力が物凄く悪くなりました。[r]ヨットも上手に乗れなくなってしまい、その時、私は神様に文句を言い続けました。[p]
-それでも僕は問題ない！！そう強がっていつもの道を歩けば、どうです？[r]歩道で停めてある自転車にぶつかって転ぶ。お店の看板を蹴って倒してしまう。[r]飲食店でテーブルに引っかかってコーヒーをこぼしてしまう…。[p]
+…それから私は病気で視力が物凄く悪くなりました。[r]ヨットも上手に乗れなくなってしまい、私は神様に文句を言い続けました。[p]
+それでも僕は問題ない！！そう強がっていつもの道を歩けば、どうです？[r]歩道で停めてある自転車にぶつかって転ぶ。お店の看板を蹴って倒してしまう。[r]飲食店でテーブルに引っかかってコーヒーをこぼしてしまう…[p]
 ちょっと前まで雑誌に載るほどの立派な自分。でも今は何もできない哀れな自分。[r]この白杖無しでは散歩もできない。とってもみじめでした。[p]
 私はこの白杖がね、大嫌いでした。呪いの杖とさえ呼んでいました。[p]
-私は卑屈になりました。きっとみんな僕のこの白杖を見て、僕のことをバカにするだろう。[r]そう思っていたんです。確信していたんです。[r]でも…実際は違ったんですよね。[p]
-＜大丈夫ですか？何かお手伝いは必要ですか？＞[r]会ったこともない人でさえも、みんな僕のことを気にかけてくれるようになったんです。[p]
-ヨット乗りの頃はみんなから完璧人間だと言われ誰も心配してくれなかったのにですよ？[p]
-そこで私はやっと気づけたのです。[r]もしかしたら自分は今までずっと誰かの助けが必要な人間だったのかもしれない。って。[r]それから私はいっぱい反省して神様に悔い改めました。[p]
+私は卑屈になりました。[r]きっとみんな僕のこの白杖を見て、僕のことをバカにするだろう。[r]そう思っていたんです。確信していたんです。[p]
+でも…実際は違ったんですよね。[p]
+＜大丈夫ですか？何かお手伝いは必要ですか？＞[r]会ったこともない人でさえも、[r]みんな僕のことを気にかけてくれるようになったんです。[p]
+ヨット乗りの頃はみんなから完璧人間だと言われて、[r]誰も心配してくれなかったのにですよ？[p]
+そこで私はやっと気づけたのです。[r]もしかしたら自分は今までずっと誰かの助けが必要な人間だったのかもしれないって。[r]それから私はいっぱい反省して神様に悔い改めました。[p]
 「僕は完璧じゃない。」[r]「神様、あなたの助けが必要な弱い人間なんです。だから毎日、助けてください。」[r]そう祈れるようになりました。[p]
-私はその時、やっと人や神様に＜助けてください＞って言えるようになったんですよね。[p]
+私はその時、[r]やっと人や神様に＜助けてください＞って言えるようになったんですよね。[p]
 私はそこまでして、やっと自分の傲慢さを＜手放す＞ことができました。[r]最初は不運な＜喪失＞に思えたことも、この＜手放す＞ために、[r]神様が用意した必要なプロセスだったと強く信じています。[p]
 僕のこの杖は、今や呪いの杖ではありません。[r]これは自分に大事なことを教えてくれた＜幸せの杖＞です。[r]私はこの杖に、そして神様に感謝しています。[p]
 [_tb_end_text]
@@ -251,14 +252,14 @@
 
 [stopbgm  time="2000"  fadeout="true"  ]
 [playbgm  volume="60"  time="2000"  loop="true"  storage="morning-due.mp3"  fadein="true"  ]
-[chara_show  name="ハナフサ"  time="1000"  wait="true"  storage="chara/8/hanafusa-1.png"  width="711"  height="1059"  left="26"  top="2"  reflect="false"  ]
+[chara_show  name="ハナフサ"  time="1000"  wait="true"  storage="chara/8/hanafusa-1.png"  width="711"  height="1059"  left="36"  top="48"  reflect="false"  ]
 [name_hanafusa]
 
 [tb_start_text mode=1 ]
 あ！！ノダさんじゃないですか！！[p]
 [_tb_end_text]
 
-[chara_show  name="ノダ"  time="1000"  wait="true"  storage="chara/9/noda-9.png"  width="972"  height="972"  left="330"  top="30"  reflect="false"  ]
+[chara_show  name="ノダ"  time="1000"  wait="true"  storage="chara/9/noda-9.png"  width="972"  height="972"  left="327"  top="88"  reflect="false"  ]
 [name_hanafusa]
 
 [tb_start_text mode=1 ]
@@ -284,7 +285,7 @@
 
 [tb_start_text mode=1 ]
 あ！！今日のは美味しいですね！！[p]
-あの…ハナフサさん…実は僕、最近…悩み事があって…。[p]
+あの…ハナフサさん…実は僕、最近…悩み事があって…[p]
 [_tb_end_text]
 
 [name_clear]
@@ -305,21 +306,93 @@
 [name_you]
 
 [tb_start_text mode=1 ]
-悩み相談にしては、ずいぶんと楽しそうな雰囲気だな…。[p]
-人には時に、何か大事な物を失ったり、もしくは何かを手放さなければならない時がある。[p]
+悩み相談にしては、ずいぶんと楽しそうな雰囲気だな…[p]
+[_tb_end_text]
+
+[name_clear]
+
+[tb_start_text mode=1 ]
+人には時に、何か大事な物を失ったり、[r]もしくは何かを手放さなければならない時がある。[p]
 ＜喪失＞と＜手放す＞の間か…[p]
 人はもう既に失ってしまったものでさえ、抱え続けることもできるかもしれない。[r]でも逆に、それを手放して神様に明け渡すこともできるのだろう。[p]
 そして、もしそれができたのなら…[p]
 人の足取りは、少しだけ軽くなるのかもしれない。[p]
 [_tb_end_text]
 
-[bg  time="4000"  method="fadeIn"  storage="black-screen.png"  ]
-[font  size="35"  color="0xffffff"  ]
+[name_you]
+
+[tb_start_text mode=1 ]
+＜喪失＞と＜手放す＞の間か…[p]
+[_tb_end_text]
+
 [name_clear]
 
 [tb_start_text mode=1 ]
-Chapter 2 「Empty Hands」 End[p]
+人はもう既に失ってしまったものでさえ、抱え続けることもできるかもしれない。[r]でも逆に、それを手放して神様に明け渡すこともできるのだろう。[p]
+そして、もしそれができたのなら…[p]
+人の足取りは、少しだけ軽くなるのかもしれない。[p]
 [_tb_end_text]
 
-[resetfont  ]
-[jump  storage="thx4playing.ks"  target=""  ]
+[tb_hide_message_window  ]
+[wait  time="3000"  ]
+[name_clear]
+
+[chara_hide_all  time="500"  ]
+[skipstop]
+
+[autostop]
+
+[bg  storage="chapter-title.png"  time="1250"  method="crossfade"  wait="true"  ]
+[layopt layer="0" page="fore" visible="true"]
+
+[ptext layer="0" page="fore" name="chapter_title_number" x="0" y="218" width="1280px" align="center" size="60" face="'Times New Roman',serif" color="0xffffff" text="Chapter 2" time="1050"]
+
+[ptext layer="0" page="fore" name="chapter_title_name" x="0" y="320" width="1280px" align="center" size="110" face="Georgia,'Times New Roman',serif" color="0xffffff" text="Empty Hands" time="1400"]
+
+[ptext layer="0" page="fore" name="chapter_title_end" x="0" y="485" width="1280px" align="center" size="60" face="'Times New Roman',serif" color="0xffffff" text="END" time="1400"]
+
+[l  ]
+[free layer="0" page="fore" name="chapter_title_number" time="1500" wait="false"]
+
+[free layer="0" page="fore" name="chapter_title_name" time="1500" wait="false"]
+
+[free layer="0" page="fore" name="chapter_title_end" time="1500" wait="false"]
+
+[bg  storage="black-screen.png"  time="1500"  method="crossfade"  wait="true"  ]
+*ask_continue
+
+[glink  color="black"  storage="chapter210.ks"  size="30"  text="Chapter&nbsp;３&nbsp;に進む"  x="475"  y="250"  width=""  height=""  _clickable_img=""  target="*Go_Chapter3"  autopos="false"  ]
+[glink  color="black"  storage="chapter210.ks"  size="30"  text="タイトル　に戻る"  x="475"  y="450"  width=""  height=""  _clickable_img=""  target="*Go_Title"  autopos="false"  ]
+[s  ]
+*Go_Chapter3
+
+[playse  volume="100"  time="1000"  buf="0"  storage="button-confirm.mp3"  ]
+[stopbgm  time="1000"  fadeout="true"  ]
+[jump  storage="chapter301.ks"  target=""  ]
+*Go_Title
+
+[playse  volume="100"  time="1000"  buf="0"  storage="button-confirm.mp3"  ]
+[tb_show_message_window  ]
+[name_clear]
+
+[tb_start_text mode=1 ]
+タイトルに戻ると、セーブされていない進行度はリセットされます。[p]
+[_tb_end_text]
+
+[tb_start_text mode=4 ]
+タイトルに戻りますか？
+[_tb_end_text]
+
+[wait  time="1000"  ]
+[glink  color="black"  storage="chapter210.ks"  size="30"  target="*go_title-cancel"  text="やっぱり戻らない"  autopos="true"  ]
+[glink  color="black"  storage="chapter210.ks"  size="30"  target="*go_title-yes"  text="タイトルに戻る"  autopos="true"  x="100"  y="100"  width=""  height=""  _clickable_img=""  ]
+[s  ]
+*go_title-cancel
+
+[playse  volume="100"  time="1000"  buf="0"  storage="button-confirm.mp3"  ]
+[jump  storage="chapter210.ks"  target="*ask_continue"  ]
+*go_title-yes
+
+[playse  volume="100"  time="1000"  buf="0"  storage="button-confirm.mp3"  ]
+[stopbgm  time="1000"  fadeout="true"  ]
+[jump  storage="title_screen.ks"  target="*start"  ]

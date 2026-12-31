@@ -3,7 +3,7 @@
 [call  storage="system/_chapter_init.ks"  target=""  ]
 [place_title text="自宅"]
 
-[playbgm  volume="50"  time="1000"  loop="true"  storage="ブレンド.mp3"  fadein="true"  ]
+[playbgm  volume="50"  time="1000"  loop="true"  storage="Blend.mp3"  fadein="true"  ]
 [place_bg storage="room205.png"]
 
 [name_clear]
@@ -22,7 +22,7 @@ ROOTS（ルーツ）について、コタニに聞いてみよう。[r]たしか
 
 [tb_image_show  time="1000"  storage="default/item-frame.png"  width="424"  height="424"  x="818"  y="60"  _clickable_img=""  name="img_8"  ]
 [tb_image_show  time="1000"  storage="default/phone3.png"  width="218"  height="327"  x="918"  y="119"  _clickable_img=""  name="img_8"  ]
-[playse  volume="70"  time="1000"  buf="0"  storage="携帯電話の着信音3.mp3"  ]
+[playse  volume="70"  time="1000"  buf="0"  storage="phone-ring-3.mp3"  ]
 [wait  time="5000"  ]
 [tb_hide_message_window  ]
 [tb_show_message_window  ]

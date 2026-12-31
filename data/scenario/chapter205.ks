@@ -1,6 +1,29 @@
 [_tb_system_call storage=system/_chapter205.ks]
 
 [call  storage="system/_chapter_init.ks"  target=""  ]
+[macro name="ch205_roots_thread_style"]
+
+[iscript]
+(function () {
+var board = document.getElementById("roots_board_ui");
+if (!board) return;
+board.classList.add("ch205_roots_thread");
+var style = document.createElement("style");
+style.textContent = [
+"#roots_board_ui.ch205_roots_thread{background:#f7faf5;border:1px solid #9cb5a8;border-radius:14px;color:#283831}",
+"#roots_board_ui.ch205_roots_thread .roots_board_header{background:#e6eee5;border-color:#b2c4b8}",
+"#roots_board_ui.ch205_roots_thread .roots_board_title{color:#2d5246;font-size:25px}",
+"#roots_board_ui.ch205_roots_thread .roots_board_hint{color:#49695c}",
+"#roots_board_ui.ch205_roots_thread .roots_post{background:#fffdf6;border:1px solid #c0cec4;border-left:4px solid #85a697;border-radius:9px;box-shadow:none}",
+"#roots_board_ui.ch205_roots_thread .roots_post_user{font-size:18px;color:#365f50}",
+"#roots_board_ui.ch205_roots_thread .roots_post_body{font-size:23px;line-height:1.55;color:#283831}"
+].join("\n");
+board.appendChild(style);
+})();
+[endscript]
+
+[endmacro]
+
 [place_title text="自宅"]
 
 
@@ -21,14 +44,14 @@
 
 [eval exp="f.ch2_dream_board_done = 0"]
 
-[playbgm  volume="50"  time="1000"  loop="true"  storage="ブレンド.mp3"  fadein="true"  ]
+[playbgm  volume="50"  time="1000"  loop="true"  storage="Blend.mp3"  fadein="true"  ]
 [place_bg storage="room205.png"]
 
 [name_you]
 
 [tb_start_text mode=1 ]
 （ノダさんと食事か…。）[p]
-（明日は何かが動きそうだ…。）[r]（しっかり備えておかなくては…。）[p]
+（明日は何かが動きそうだ…しっかり備えておかなくては…）[p]
 [_tb_end_text]
 
 [name_clear]
@@ -42,7 +65,7 @@
 [name_you]
 
 [tb_start_text mode=4 ]
-（さて、何をしようか…聖書は読んでおきたいが…。）
+（さて、何をしようか…聖書は読んでおきたいが…）
 [_tb_end_text]
 
 [wait  time="1000"  ]
@@ -54,7 +77,7 @@
 [glink  color="gray"  storage="chapter205.ks"  size="25"  text="コタニに電話"  target="*prep_menu"  ]
 [endif]
 
-[if exp="f.ch2_prep_roots_done == 0"]
+[if exp="f.ch2_local_board_done !== 1 || f.ch2_dream_board_done !== 1"]
 
 [glink  color="black"  storage="chapter205.ks"  size="25"  text="ROOTSで情報収集"  target="*prep_roots"  ]
 [else]
@@ -81,18 +104,18 @@
 [name_you]
 
 [tb_start_text mode=1 ]
-コタニと電話しておこう。[r]アイツに色々相談できるかもしれない。[p]
+コタニと電話しておこう。アイツに色々相談できるかもしれない。[p]
 [_tb_end_text]
 
 [name_clear]
 
 [tb_start_text mode=1 ]
-俺はコタニに通話した。[r]夜中だが出てくれるだろうか…。[p]
+俺はコタニに通話した。夜中だが出てくれるだろうか…。[p]
 [_tb_end_text]
 
 [tb_image_show  time="0"  storage="default/item-frame.png"  width="424"  height="424"  x="818"  y="60"  _clickable_img=""  name="img_43"  ]
 [tb_image_show  time="1000"  storage="default/phone3.png"  width="218"  height="326"  x="920"  y="119"  _clickable_img=""  name="img_43"  ]
-[playse  volume="70"  time="1000"  buf="0"  storage="携帯電話の着信音3.mp3"  loop="true"  ]
+[playse  volume="70"  time="1000"  buf="0"  storage="phone-ring-3.mp3"  loop="true"  ]
 [wait  time="4000"  ]
 [stopse  time="1000"  buf="0"  ]
 [name_kotani]
@@ -155,7 +178,8 @@
 [name_kotani]
 
 [tb_start_text mode=1 ]
-なるほどねー。[r]そういう人にイエス様のこと伝えるの、かなり時間かかるよね。[p]
+なるほどねー。[p]
+そういう人にイエス様のこと伝えるの、かなり時間かかるよね。[p]
 で、結局救われないってパターンも少なくないからさ。[r]こっちも根気がいるよね。[p]
 [_tb_end_text]
 
@@ -169,7 +193,7 @@
 [name_kotani]
 
 [tb_start_text mode=1 ]
-ふーん…なるほどね…。[p]
+ふーん…なるほどね…[p]
 たしかに世のことも知らないと、強くはなれないかもね。[p]
 でも…弱くても良いんじゃないかな？[p]
 ＜弱い時にこそ強い＞。それも真理の１つだよ。[p]
@@ -200,51 +224,97 @@
 [jump  storage="chapter205.ks"  target="*prep_menu"  ]
 *prep_roots
 
+[name_you]
+
+[tb_start_text mode=1 ]
+（まずいな、ROOTSが気になってきた。）[p]
+（ネットサーフィンにハマらないようにしなければ…今日で最後にしよう。）[p]
+[_tb_end_text]
+
+[call  storage="chapter205.ks"  target="*prep_roots_open"  ]
+[name_you]
+
+[tb_start_text mode=1 ]
+（見たいものはもう特に無さそうだ。）[p]
+[_tb_end_text]
+
+[jump  storage="chapter205.ks"  target="*prep_menu"  ]
+*prep_roots_open
+
+[if exp="f.ch2_prep_roots_done !== 1"]
+
 [eval exp="f.ch2_prep_roots_done = 1"]
 
 [eval exp="f.ch2_prep_count += 1"]
 
-[name_you]
-
-[tb_start_text mode=1 ]
-（まずいな、ROOTSが気になってきた。）[r]（ネットサーフィンにハマらないようにしなければ…。今日で最後にしよう。）[p]
-[_tb_end_text]
+[endif]
 
 [playbgm  volume="60"  time="1000"  loop="true"  storage="Calm-Cosmos.mp3"  fadein="true"  ]
 [bg  time="1000"  method="crossfade"  storage="roots_2.png"  ]
 [name_you]
 
 [tb_start_text mode=1 ]
-（今、このエリア付近で盛り上がっている掲示板は…この２つか…。）[r]（どちらを見ようか…。）[p]
+（今、このエリア付近で盛り上がっている掲示板は…この２つか…）[p]
+（どちらを見ようか…）[p]
 [_tb_end_text]
 
 *prep_roots_menu
 
+[jump  storage="chapter205.ks"  target="*prep_roots_return"  cond="f.ch2_local_board_done===1&&f.ch2_dream_board_done===1"  ]
+[tb_hide_message_window  ]
 [wait  time="1000"  ]
 [if exp="f.ch2_local_board_done == 0"]
 
-[glink  color="black"  storage="chapter205.ks"  size="25"  text="聖見商店街&nbsp;愛好家の集い"  target="*prep_board_local"  autopos="true"  ]
+[glink  color="black"  storage="chapter205.ks"  size="25"  text="聖見商店街&nbsp;愛好家の集い"  target="*prep_board_local"  autopos="true"  width="580"  name="ch205_roots_card"  ]
 [else]
 
-[glink  color="gray"  storage="chapter205.ks"  size="25"  text="聖見商店街&nbsp;愛好家の集い"  target="*prep_roots_menu"  autopos="true"  ]
+[glink  color="gray"  storage="chapter205.ks"  size="25"  text="聖見商店街&nbsp;愛好家の集い"  target="*prep_roots_menu"  autopos="true"  width="580"  name="ch205_roots_card"  ]
 [endif]
 
 [if exp="f.ch2_dream_board_done == 0"]
 
-[glink  color="black"  storage="chapter205.ks"  size="25"  text="頭の形をした夢"  target="*prep_board_dream"  autopos="true"  ]
+[glink  color="black"  storage="chapter205.ks"  size="25"  text="頭の形をした夢"  target="*prep_board_dream"  autopos="true"  width="580"  name="ch205_roots_card"  ]
 [else]
 
-[glink  color="gray"  storage="chapter205.ks"  size="25"  text="頭の形をした夢"  target="*prep_roots_menu"  autopos="true"  ]
+[glink  color="gray"  storage="chapter205.ks"  size="25"  text="頭の形をした夢"  target="*prep_roots_menu"  autopos="true"  width="580"  name="ch205_roots_card"  ]
 [endif]
 
-[glink  color="black"  storage="chapter205.ks"  size="25"  text="興味のあるものはなさそうだ"  target="*prep_roots_return"  x="0"  y="0"  width=""  height=""  _clickable_img=""  autopos="true"  ]
+[iscript]
+(function () {
+var cards = TYRANO.kag.layer.getFreeLayer().find(".ch205_roots_card").toArray();
+cards.forEach(function (card) {
+var title = document.createElement("span");
+var status = document.createElement("span");
+var row = document.createElement("span");
+var read = card.classList.contains("gray");
+title.textContent = card.textContent;
+title.style.overflowWrap = "anywhere";
+status.textContent = read ? "既読" : "未読";
+status.style.cssText = "flex:none;padding:4px 12px;border-radius:999px;font-size:17px;line-height:1.3;color:#345a50;background:#dcebe2";
+row.style.cssText = "display:flex;align-items:center;justify-content:space-between;gap:24px;text-align:left";
+card.style.cssText += ";background:"+ (read ? "#e5ebe6" : "#fffdf6") +
+";color:#283831;border:1px solid #9cb5a8;border-left:5px solid #709b89;border-radius:14px;" +
+"box-shadow:0 2px 8px rgba(43,68,56,.13);text-shadow:none;line-height:1.45;padding:16px 24px";
+card.setAttribute("aria-label", title.textContent + "、" + status.textContent);
+if (read) {
+card.setAttribute("aria-disabled", "true");
+card.tabIndex = -1;
+card.style.pointerEvents = "none";
+}
+row.appendChild(title);
+row.appendChild(status);
+card.replaceChildren(row);
+});
+})();
+[endscript]
+
 [s  ]
 *prep_board_local
 
-[eval exp="f.ch2_local_board_done = 1"]
-
 [tb_eval  exp="f.knowledge+=3"  name="knowledge"  cmd="+="  op="t"  val="3"  val_2="undefined"  ]
 [roots_board_open thread="＜聖見商店街 愛好家の集い＞"]
+
+[ch205_roots_thread_style]
 
 [roots_post user="YMS-15" text="模型屋のじいさん最近見ないけど何で？/nデザインナイフどこに売ってんの"]
 
@@ -295,18 +365,20 @@
 （やっぱりあそこには何かがあるのかもしれないな。）[p]
 [_tb_end_text]
 
+[eval exp="f.ch2_local_board_done = 1"]
+
 [jump  storage="chapter205.ks"  target="*prep_roots_menu"  ]
 *prep_board_dream
 
-[eval exp="f.ch2_dream_board_done = 1"]
-
 [roots_board_open thread="＜頭の形をした夢＞"]
+
+[ch205_roots_thread_style]
 
 [roots_post user="Tri-Heads" text="ああああああああああああ音がする。/n俺を責める音が降ってきた。/n音が俺に溺れるように"]
 
 [roots_post user="Tri-Heads" text="許してくれ、夢を舐めて味を知りたかっただけなんだ。"]
 
-[roots_post user="Tri-Heads" text="お前、戻ってきたのか？いなくなったはずじゃ？"]
+[roots_post user="Tri-Heads" text="アンタ、戻ってきたのか？いなくなったはずじゃ？"]
 
 [roots_post user="Tri-Heads" text="あなたもドラムを叩いてみたら？/n脳から汁がドバドバ出ますよ。最高ですよ。/n幸せの汁です。これがあの幸せの汁です。"]
 
@@ -316,7 +388,7 @@
 
 [roots_post user="Tri-Heads" text="音符を集めるシンバル猿はssssssssssssssssss潰れた"]
 
-[roots_post user="Tri-Heads" text="エレベーターじゃないと上には行けないぞ？/nメイン通路の奴は電池切れで動けないはずだ。"]
+[roots_post user="Tri-Heads" text="エレベーターじゃないと上には行けないぞ？/n最初の奴は電池切れで動けないはずだ。"]
 
 [roots_post user="Tri-Heads" text="俺の楽屋には入るな。"]
 
@@ -337,25 +409,23 @@
 [name_you]
 
 [tb_start_text mode=1 ]
-（なんだ今の掲示板は…？）[r]（狂った奴が１人で書き込み続けていたようだが…こっちまで気が狂いそうだ。）[p]
+（なんだ今の掲示板は…？）[p]
+（狂った奴が１人で書き込み続けていたようだが…こっちまで気が狂いそうだ。）[p]
 （再アクセスはやめておこう。）[p]
 [_tb_end_text]
 
 [tb_eval  exp="f.empathy-=3"  name="empathy"  cmd="-="  op="t"  val="3"  val_2="undefined"  ]
 [tb_eval  exp="f.knowledge-=2"  name="knowledge"  cmd="-="  op="t"  val="2"  val_2="undefined"  ]
+[eval exp="f.ch2_dream_board_done = 1"]
+
 [jump  storage="chapter205.ks"  target="*prep_roots_menu"  ]
 *prep_roots_return
 
-[name_you]
-
-[tb_start_text mode=1 ]
-（見たいものはもう特に無さそうだ…。）[p]
-[_tb_end_text]
-
 [place_bg storage="room205.png"]
 
-[playbgm  volume="50"  time="1000"  loop="true"  storage="ブレンド.mp3"  fadein="true"  ]
-[jump  storage="chapter205.ks"  target="*prep_menu"  ]
+[playbgm  volume="50"  time="1000"  loop="true"  storage="Blend.mp3"  fadein="true"  ]
+[jump  storage="chapter205.ks"  target="*prep_menu"  cond="!TYRANO.kag.getStack('call')"  ]
+[return  ]
 *prep_bible
 
 [eval exp="f.ch2_prep_bible_done = 1"]
@@ -436,22 +506,62 @@
 [jump  storage="chapter205.ks"  target="*prep_menu"  ]
 *prep_sleep
 
-[if exp="f.ch2_prep_count >= 3"]
-
-[tb_eval  exp="f.mental-=3"  name="mental"  cmd="-="  op="t"  val="3"  val_2="undefined"  ]
-[name_system]
-
-[tb_start_text mode=1 ]
-夜更かしをしてしまった。完全に寝不足だ。[r]あなたの＜精神＞が少し低下した。[p]
-[_tb_end_text]
-
-[endif]
-
+[jump  storage="chapter205.ks"  target="*prep_sleep_roots"  cond="f.ch2_local_board_done!==1||f.ch2_dream_board_done!==1"  ]
+[call  storage="chapter205.ks"  target="*prep_sleep_penalty"  ]
 [name_you]
 
 [tb_start_text mode=1 ]
 もうこんな時間だ…今日は寝よう。[p]
 [_tb_end_text]
+
+[jump  storage="chapter205.ks"  target="*prep_sleep_finish"  ]
+*prep_sleep_roots
+
+[name_clear]
+
+[tb_start_text mode=1 ]
+俺は横になって、まぶたを閉じた。[p]
+だが…どうしても気になることがあった。[p]
+[_tb_end_text]
+
+[name_you]
+
+[tb_start_text mode=1 ]
+（まずいな…寝る前にROOTSが気になり始めてしまった…。）[p]
+（時間もある。１～２分だけ見てから寝よう。）[p]
+[_tb_end_text]
+
+[call  storage="chapter205.ks"  target="*prep_roots_open"  ]
+[name_you]
+
+[tb_start_text mode=1 ]
+（寝ようと思ったが、結局じっくり見てしまった…。）[p]
+（さすがにもう寝よう。）[p]
+[_tb_end_text]
+
+[call  storage="chapter205.ks"  target="*prep_sleep_penalty"  ]
+[jump  storage="chapter205.ks"  target="*prep_sleep_finish"  ]
+*prep_sleep_penalty
+
+[if exp="f.ch2_prep_count >= 3"]
+
+[name_clear]
+
+[tb_start_text mode=1 ]
+夜更かしをしてしまった。完全に寝不足だ。[p]
+[_tb_end_text]
+
+[tb_eval  exp="f.mental-=3"  name="mental"  cmd="-="  op="t"  val="3"  val_2="undefined"  ]
+[name_system]
+
+[tb_start_text mode=1 ]
+あなたの＜精神＞が少し低下した。[p]
+[_tb_end_text]
+
+[endif]
+
+[return  ]
+*prep_sleep_finish
 
 [stopbgm  time="3000"  fadeout="true"  ]
 [jump  storage="chapter206.ks"  target=""  ]

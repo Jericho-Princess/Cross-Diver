@@ -6,4 +6,9 @@
 ;
 ;
 ;return 必須
+; ステータスを閉じた場合だけ、復元済みの元画面でタイマーを再開する。
+[if exp="window.logosTimerPaused === true && f.status_open === 0"]
+[logos_timer_resume]
+[endif]
+
 [return]

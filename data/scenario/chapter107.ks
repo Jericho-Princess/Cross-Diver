@@ -48,7 +48,7 @@
 [_tb_end_text]
 
 [bg  time="500"  method="crossfade"  storage="black-screen.png"  ]
-[playse  volume="100"  time="1000"  buf="0"  storage="玄関ドアを開ける.mp3"  ]
+[playse  volume="100"  time="1000"  buf="0"  storage="front-door-open.mp3"  ]
 [place_title text="ショッピングモール"]
 
 [playbgm  volume="40"  time="1000"  loop="true"  storage="Sweet-vermouth.mp3"  fadein="true"  ]
@@ -61,7 +61,7 @@
 （…見つけた。コタニとあの女の子だ。）[p]
 [_tb_end_text]
 
-[chara_show  name="コタニ"  time="1000"  wait="true"  storage="chara/3/コタニ③爆笑.png"  width="785"  height="1180"  left="47"  top="14"  reflect="false"  ]
+[chara_show  name="コタニ"  time="1000"  wait="true"  storage="chara/3/kotani-3.png"  width="785"  height="1180"  left="47"  top="14"  reflect="false"  ]
 [name_kotani]
 
 [tb_start_text mode=1 ]
@@ -74,7 +74,7 @@
 いや、こっちこそありがとう。[r]それで、この子が…。[p]
 [_tb_end_text]
 
-[chara_show  name="リナ"  time="1000"  wait="true"  storage="chara/4/リナ①通常.png"  width="575"  height="865"  left="555"  top="137"  reflect="false"  ]
+[chara_show  name="リナ"  time="1000"  wait="true"  storage="chara/4/rina-1.png"  width="575"  height="865"  left="555"  top="137"  reflect="false"  ]
 [tb_eval  exp="f.rina_heart=50"  name="rina_heart"  cmd="="  op="t"  val="50"  val_2="undefined"  ]
 [name_rina]
 
@@ -102,8 +102,8 @@
 
 [if exp="f.shop_loop == 1"]
 
-[chara_mod  name="コタニ"  time="0"  cross="true"  storage="chara/3/コタニ③爆笑.png"  ]
-[chara_mod  name="リナ"  time="0"  cross="true"  storage="chara/4/リナ①通常.png"  ]
+[chara_mod  name="コタニ"  time="0"  cross="true"  storage="chara/3/kotani-3.png"  ]
+[chara_mod  name="リナ"  time="0"  cross="true"  storage="chara/4/rina-1.png"  ]
 [endif]
 
 
@@ -179,8 +179,8 @@
 
 [place_bg storage="shopping-mall_crepe.png"]
 
-[chara_show  name="コタニ"  time="1000"  wait="true"  storage="chara/3/コタニ⑤微笑.png"  width="792"  height="1188"  left="12"  top="15"  reflect="false"  ]
-[chara_show  name="リナ"  time="1000"  wait="true"  storage="chara/4/リナ①通常.png"  width="605"  height="910"  left="539"  top="136"  reflect="false"  ]
+[chara_show  name="コタニ"  time="1000"  wait="true"  storage="chara/3/kotani-5.png"  width="792"  height="1188"  left="12"  top="15"  reflect="false"  ]
+[chara_show  name="リナ"  time="1000"  wait="true"  storage="chara/4/rina-1.png"  width="605"  height="910"  left="539"  top="136"  reflect="false"  ]
 [name_you]
 
 [tb_start_text mode=1 ]
@@ -195,7 +195,7 @@
 あ、すいませーん。[r]「ロイヤルストロベリークレープ」１つください。[p]
 [_tb_end_text]
 
-[chara_mod  name="コタニ"  time="600"  cross="true"  storage="chara/3/コタニ③爆笑.png"  ]
+[chara_mod  name="コタニ"  time="200"  cross="true"  storage="chara/3/kotani-3.png"  ]
 [name_kotani]
 
 [tb_start_text mode=1 ]
@@ -209,7 +209,7 @@
 こっちは、チョコバニラクレープを１つ。[r]トッピングはチョコスプレーと、ベルギーチョコ、それとカカオパウダーで。[p]
 [_tb_end_text]
 
-[chara_mod  name="リナ"  time="600"  cross="true"  storage="chara/4/リナ④ドン引き.png"  ]
+[chara_mod  name="リナ"  time="200"  cross="true"  storage="chara/4/rina-4.png"  ]
 [name_rina]
 
 [tb_start_text mode=1 ]
@@ -234,8 +234,8 @@
 
 [place_bg storage="shopping-mall_exhibition.png"]
 
-[chara_show  name="コタニ"  time="1000"  wait="true"  storage="chara/3/コタニ⑤微笑.png"  width="790"  height="1185"  left="5"  top="20"  reflect="false"  ]
-[chara_show  name="リナ"  time="1000"  wait="true"  storage="chara/4/リナ①通常.png"  width="605"  height="910"  left="535"  top="133"  reflect="false"  ]
+[chara_show  name="コタニ"  time="1000"  wait="true"  storage="chara/3/kotani-5.png"  width="790"  height="1185"  left="5"  top="20"  reflect="false"  ]
+[chara_show  name="リナ"  time="1000"  wait="true"  storage="chara/4/rina-1.png"  width="605"  height="910"  left="535"  top="133"  reflect="false"  ]
 [name_clear]
 
 [tb_start_text mode=1 ]
@@ -250,7 +250,7 @@
 お母さんのことはとても尊敬してるし、偉いなって思う。[p]
 [_tb_end_text]
 
-[chara_mod  name="リナ"  time="600"  cross="true"  storage="chara/4/リナ②孤独.png"  ]
+[chara_mod  name="リナ"  time="200"  cross="true"  storage="chara/4/rina-2.png"  ]
 [name_rina]
 
 [tb_start_text mode=1 ]
@@ -258,7 +258,7 @@
 時々…わからなくなることがあるんだよね。[p]
 [_tb_end_text]
 
-[chara_mod  name="リナ"  time="600"  cross="true"  storage="chara/4/リナ①通常.png"  ]
+[chara_mod  name="リナ"  time="200"  cross="true"  storage="chara/4/rina-1.png"  ]
 [name_rina]
 
 [tb_start_text mode=1 ]
@@ -280,8 +280,8 @@
 
 [place_bg storage="shopping-mall_electronics.png"]
 
-[chara_show  name="コタニ"  time="1000"  wait="true"  storage="chara/3/コタニ④驚き.png"  width="789"  height="1182"  left="5"  top="20"  reflect="false"  ]
-[chara_show  name="リナ"  time="1000"  wait="true"  storage="chara/4/リナ①通常.png"  width="604"  height="908"  left="532"  top="129"  reflect="false"  ]
+[chara_show  name="コタニ"  time="1000"  wait="true"  storage="chara/3/kotani-4.png"  width="789"  height="1182"  left="5"  top="20"  reflect="false"  ]
+[chara_show  name="リナ"  time="1000"  wait="true"  storage="chara/4/rina-1.png"  width="604"  height="908"  left="532"  top="129"  reflect="false"  ]
 [name_kotani]
 
 [tb_start_text mode=1 ]
@@ -296,12 +296,12 @@
 
 [name_kotani]
 
-[chara_mod  name="コタニ"  time="600"  cross="true"  storage="chara/3/コタニ②笑顔.png"  ]
+[chara_mod  name="コタニ"  time="200"  cross="true"  storage="chara/3/kotani-2.png"  ]
 [tb_start_text mode=1 ]
 えぇ…まぁ掃除機は欲しかったけど…。[p]
 [_tb_end_text]
 
-[chara_mod  name="リナ"  time="600"  cross="true"  storage="chara/4/リナ③笑う.png"  ]
+[chara_mod  name="リナ"  time="200"  cross="true"  storage="chara/4/rina-3.png"  ]
 [name_clear]
 
 [tb_start_text mode=1 ]
@@ -342,8 +342,8 @@
 
 [place_bg storage="shopping-mall_game.png"]
 
-[chara_show  name="コタニ"  time="1000"  wait="true"  storage="chara/3/コタニ⑤微笑.png"  width="792"  height="1188"  left="1"  top="16"  reflect="false"  ]
-[chara_show  name="リナ"  time="1000"  wait="true"  storage="chara/4/リナ①通常.png"  width="605"  height="910"  left="529"  top="126"  reflect="false"  ]
+[chara_show  name="コタニ"  time="1000"  wait="true"  storage="chara/3/kotani-5.png"  width="792"  height="1188"  left="1"  top="16"  reflect="false"  ]
+[chara_show  name="リナ"  time="1000"  wait="true"  storage="chara/4/rina-1.png"  width="605"  height="910"  left="529"  top="126"  reflect="false"  ]
 [name_clear]
 
 [tb_start_text mode=1 ]
@@ -472,7 +472,7 @@
 …なるほどね。[p]
 [_tb_end_text]
 
-[chara_mod  name="コタニ"  time="600"  cross="true"  storage="chara/3/コタニ⑥饒舌.png"  ]
+[chara_mod  name="コタニ"  time="200"  cross="true"  storage="chara/3/kotani-6.png"  ]
 [tb_start_text mode=1 ]
 あ、そうだ、思い出した！！[r]良い公園が近くにあるからさ、そこにみんなで行こうよ。[r]散歩だよ。とりあえず歩こうよ！！[p]
 [_tb_end_text]

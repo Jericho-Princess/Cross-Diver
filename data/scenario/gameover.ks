@@ -43,9 +43,9 @@
 [name_you]
 
 [tb_start_text mode=1 ]
-ダメだ…。[p]
-意識が保てない…俺は…。[p]
-俺は…。[p]
+ダメだ…[p]
+意識が保てない…俺は…[p]
+俺は…[p]
 [_tb_end_text]
 
 [name_clear]
@@ -63,7 +63,7 @@
 [s  ]
 *Go_Title
 
-[playse  volume="100"  time="1000"  buf="0"  storage="決定ボタン.mp3"  ]
+[playse  volume="100"  time="1000"  buf="0"  storage="button-confirm.mp3"  ]
 [tb_show_message_window  ]
 [name_clear]
 
@@ -81,12 +81,12 @@
 [s  ]
 *go_title-cancel
 
-[playse  volume="100"  time="1000"  buf="0"  storage="決定ボタン.mp3"  ]
+[playse  volume="100"  time="1000"  buf="0"  storage="button-confirm.mp3"  ]
 [tb_hide_message_window  ]
 [jump  storage="gameover.ks"  target="*ask_continue"  ]
 *go_title-yes
 
-[playse  volume="100"  time="1000"  buf="0"  storage="決定ボタン.mp3"  ]
+[playse  volume="100"  time="1000"  buf="0"  storage="button-confirm.mp3"  ]
 [stopbgm  time="1000"  fadeout="true"  ]
 [jump  storage="title_screen.ks"  target="*start"  ]
 
@@ -121,6 +121,21 @@
 [if exp="f.gameover_retry_id == 209"]
 
 [jump  storage="chapter209.ks"  target="*start"  ]
+[endif]
+
+[if exp="f.gameover_retry_id == 310"]
+
+[jump  storage="chapter310.ks"  target=""  ]
+[endif]
+
+[if exp="f.gameover_retry_id == 311"]
+
+[jump  storage="chapter311.ks"  target=""  ]
+[endif]
+
+[if exp="f.gameover_retry_id == 312"]
+
+[jump  storage="chapter312.ks"  target="*retry_soundroom"  ]
 [endif]
 
 

@@ -1,4 +1,4 @@
-﻿;==================================================
+;==================================================
 ; system/_chapter_init.ks
 ; チャプター共通初期化ファイル
 ; 各チャプター冒頭で呼び出す
@@ -55,7 +55,7 @@
 [endmacro]
 
 [macro name="name_someone"]
-[speaker name="？？？" color="0x4B0082"]
+[speaker name="？？？" color="0x8C5CAF"]
 [focus_none]
 [endmacro]
 
@@ -119,6 +119,36 @@
 [speaker name="狩人の悪霊" color="0x00ff00"]
 [endmacro]
 
+[macro name="name_scure"]
+[focus_speaker name="糸切の悪霊"]
+[speaker name="糸切の悪霊" color="0x00ff00"]
+[endmacro]
+
+[macro name="name_nazulva"]
+[focus_speaker name="天を睨む悪霊"]
+[speaker name="天を睨む悪霊" color="0x00ff00"]
+[endmacro]
+
+[macro name="name_mizuchi"]
+[focus_mizuchi]
+[speaker name="ミヅチ" color="0x00ff00"]
+[endmacro]
+
+[macro name="name_chifuyu"]
+[focus_chifuyu]
+[speaker name="チフユ" color="0xCC99FF"]
+[endmacro]
+
+[macro name="name_aoharu"]
+[focus_aoharu]
+[speaker name="アオハル" color="0xFF4500"]
+[endmacro]
+
+[macro name="name_announce"]
+[focus_none]
+[speaker name="アナウンス" color="0xFF4500"]
+[endmacro]
+
 [macro name="name_clear"]
 [focus_none]
 [free layer="message0" page="fore" name="speaker_name"]
@@ -132,6 +162,8 @@
 
 [macro name="show_status_button"]
 
+; 同じボタンを重ねず、従来と同じ位置・機能で1個だけ表示する。
+[clearfix name="status_btn"]
 [button name="status_btn" role="sleepgame" fix="true" graphic="status_btn.png" x="1207" y="25" storage="status.ks" target="*status_start"]
 
 [endmacro]
@@ -144,7 +176,7 @@
 
 [macro name="hide_status_button"]
 
-[freeimage layer="fix" name="status_btn"]
+[clearfix name="status_btn"]
 
 [endmacro]
 
@@ -152,75 +184,87 @@
 ; 話者フォーカス
 ;==================================================
 
+[macro name="focus_speaker"]
+
+[iscript]
+(function () {
+  var characters = TYRANO.kag.chara;
+  var speaker = mp.name ? characters.getCharaContainer(mp.name) : $();
+  var listenerBrightness = mp.brightness || "50";
+
+  characters.getCharaContainer().not(speaker)
+    .setFilterCSS("brightness(" + listenerBrightness + "%)", false)
+    .addClass("tyrano_filter_effect");
+  speaker.setFilterCSS("brightness(100%)", false)
+    .addClass("tyrano_filter_effect");
+})();
+[endscript]
+
+[endmacro]
+
 [macro name="focus_you"]
-; 主人公は立ち絵がない想定なので、全員少し暗め
-[filter layer="0" name="コタニ" brightness="50"]
-[filter layer="0" name="リナ" brightness="50"]
-[filter layer="0" name="トゥアン" brightness="50"]
-[filter layer="0" name="魚の悪霊" brightness="50"]
-[filter layer="0" name="ワタリ" brightness="50"]
-[filter layer="0" name="ノダ" brightness="50"]
-[filter layer="0" name="チラシ配りの女性" brightness="50"]
-[filter layer="0" name="ハナフサ" brightness="50"]
-[filter layer="0" name="狩人の悪霊" brightness="50"]
+; 主人公に立ち絵がないため、画面の立ち絵はすべて聞き手。
+[focus_speaker]
 [endmacro]
 
 [macro name="focus_tuan"]
-[filter layer="0" name="トゥアン" brightness="100"]
+[focus_speaker name="トゥアン"]
 [endmacro]
 
 [macro name="focus_kotani"]
-[filter layer="0" name="コタニ" brightness="100"]
-[filter layer="0" name="リナ" brightness="50"]
+[focus_speaker name="コタニ"]
 [endmacro]
 
 [macro name="focus_rina"]
-[filter layer="0" name="コタニ" brightness="50"]
-[filter layer="0" name="リナ" brightness="100"]
-[endmacro]
-
-[macro name="focus_all"]
-[filter layer="0" name="コタニ" brightness="100"]
-[filter layer="0" name="リナ" brightness="100"]
+[focus_speaker name="リナ"]
 [endmacro]
 
 [macro name="focus_fish"]
-[filter layer="0" name="魚の悪霊" brightness="100"]
+[focus_speaker name="魚の悪霊"]
 [endmacro]
 
 [macro name="focus_watari"]
-[filter layer="0" name="ワタリ" brightness="100"]
+[focus_speaker name="ワタリ"]
 [endmacro]
 
 [macro name="focus_instructor"]
-[filter layer="0" name="インストラクター" brightness="100"]
+[focus_speaker name="インストラクター"]
 [endmacro]
 
 [macro name="focus_flyer"]
-[filter layer="0" name="チラシ配りの女性" brightness="100"]
+[focus_speaker name="チラシ配りの女性"]
 [endmacro]
 
 [macro name="focus_noda"]
-[filter layer="0" name="ノダ" brightness="100"]
-[filter layer="0" name="ハナフサ" brightness="50"]
+[focus_speaker name="ノダ"]
 [endmacro]
 
 [macro name="focus_hanafusa"]
-[filter layer="0" name="ハナフサ" brightness="100"]
-[filter layer="0" name="ノダ" brightness="50"]
+[focus_speaker name="ハナフサ"]
 [endmacro]
 
 [macro name="focus_dhunter"]
-[filter layer="0" name="狩人の悪霊" brightness="100"]
+[focus_speaker name="狩人の悪霊"]
+[endmacro]
+
+[macro name="focus_mizuchi"]
+[focus_speaker name="ミヅチ"]
+[endmacro]
+
+[macro name="focus_chifuyu"]
+[focus_speaker name="チフユ"]
+[endmacro]
+
+[macro name="focus_aoharu"]
+[focus_speaker name="アオハル"]
+[endmacro]
+
+[macro name="focus_all"]
+[focus_speaker brightness="100"]
 [endmacro]
 
 [macro name="focus_none"]
-[filter layer="0" name="コタニ" brightness="75"]
-[filter layer="0" name="リナ" brightness="75"]
-[filter layer="0" name="魚の悪霊" brightness="75"]
-[filter layer="0" name="ノダ" brightness="75"]
-[filter layer="0" name="ハナフサ" brightness="75"]
-[filter layer="0" name="狩人の悪霊" brightness="75"]
+[focus_speaker brightness="75"]
 [endmacro]
 
 
@@ -250,6 +294,16 @@
 [tb_hide_message_window]
 [name_clear]
 
+; 地名の表示中は、表示中のゲージを一時的に隠す
+[iscript]
+TYRANO.kag.layer.getLayer("4", "fore")
+  .add(TYRANO.kag.layer.getLayer("2", "fore"))
+  .find(".dive_gauge_fill, .dive_gauge_frame").css("visibility", "hidden");
+[endscript]
+
+[free layer="2" page="fore" name="place_title_text_1"]
+[free layer="2" page="fore" name="place_title_text_2"]
+
 ; 表示中のキャラを全員消す
 [chara_hide_all time="500"]
 
@@ -268,17 +322,29 @@ tf.place_title_line2 = tf.place_title_lines.slice(1).join(" ");
 
 tf.place_title_has_line2 = (tf.place_title_line2.length > 0) ? 1 : 0;
 
-tf.place_title_x1_single = Math.max(40, 640 - (tf.place_title_line1.length * 50));
-tf.place_title_x1_double = Math.max(60, 640 - (tf.place_title_line1.length * 36));
-tf.place_title_x2_double = Math.max(60, 640 - (tf.place_title_line2.length * 30));
+(function () {
+  var canvas = document.createElement("canvas");
+  var context = canvas.getContext("2d");
+  var screenWidth = Number(TYRANO.kag.config.scWidth);
+  var fontFamily = "serif, '游明朝'";
+
+  function centeredX(text, fontSize) {
+    context.font = fontSize + "px " + fontFamily;
+    return Math.max(0, Math.round((screenWidth - context.measureText(text).width) / 2));
+  }
+
+  tf.place_title_x1_single = centeredX(tf.place_title_line1, 100);
+  tf.place_title_x1_double = centeredX(tf.place_title_line1, 72);
+  tf.place_title_x2_double = centeredX(tf.place_title_line2, 60);
+})();
 [endscript]
 
 ; 地名をじんわり表示。2行指定時だけ文字サイズと位置を調整する。
 [if exp="tf.place_title_has_line2 == 1"]
-[tb_ptext_show x="&tf.place_title_x1_double" y="230" size="72" color="0xffffff" time="1500" text="&tf.place_title_line1" anim="false" face="serif,'游明朝'" edge="undefined" shadow="undefined"]
-[tb_ptext_show x="&tf.place_title_x2_double" y="330" size="60" color="0xffffff" time="1500" text="&tf.place_title_line2" anim="false" face="serif,'游明朝'" edge="undefined" shadow="undefined"]
+[tb_ptext_show name="place_title_text_1" x="&tf.place_title_x1_double" y="230" size="72" color="0xffffff" time="1500" text="&tf.place_title_line1" anim="false" face="serif,'游明朝'" edge="undefined" shadow="undefined"]
+[tb_ptext_show name="place_title_text_2" x="&tf.place_title_x2_double" y="330" size="60" color="0xffffff" time="1500" text="&tf.place_title_line2" anim="false" face="serif,'游明朝'" edge="undefined" shadow="undefined"]
 [else]
-[tb_ptext_show x="&tf.place_title_x1_single" y="275" size="100" color="0xffffff" time="1500" text="&tf.place_title_line1" anim="false" face="serif,'游明朝'" edge="undefined" shadow="undefined"]
+[tb_ptext_show name="place_title_text_1" x="&tf.place_title_x1_single" y="275" size="100" color="0xffffff" time="1500" text="&tf.place_title_line1" anim="false" face="serif,'游明朝'" edge="undefined" shadow="undefined"]
 [endif]
 
 [wait time="500"]
@@ -294,11 +360,37 @@ tf.place_title_x2_double = Math.max(60, 640 - (tf.place_title_line2.length * 30)
 
 [macro name="place_bg"]
 
+[iscript]
+(function () {
+  var layer = TYRANO.kag.layer.getLayer("2", "fore");
+  tf.dive_gauge_after_title = mp.dive_gauge === "true" ||
+    TYRANO.kag.layer.getLayer("4", "fore").add(layer)
+      .find(".dive_gauge_frame").css("visibility") === "hidden";
+  tf.place_title_visible = layer.find(".place_title_text_1").length > 0;
+})();
+[endscript]
+
 [bg time="1000" method="crossfade" storage="%storage"]
 
-[tb_ptext_hide time="3000"]
+[if exp="tf.place_title_visible"]
+[free layer="2" page="fore" name="place_title_text_2" time="3000" wait="false"]
+[free layer="2" page="fore" name="place_title_text_1" time="3000" wait="true"]
+[endif]
 
 [tb_show_message_window]
+
+[if exp="tf.dive_gauge_after_title"]
+[show_dive_gauge]
+[iscript]
+TYRANO.kag.layer.getLayer("4", "fore")
+  .find(".dive_gauge_fill, .dive_gauge_frame")
+  .css("opacity", 0)
+  .animate({opacity: 1}, {
+    duration: TYRANO.kag.cutTimeWithSkip(1000),
+    queue: false
+  });
+[endscript]
+[endif]
 
 [endmacro]
 
@@ -409,13 +501,12 @@ tf.place_title_x2_double = Math.max(60, 640 - (tf.place_title_line2.length * 30)
 
 [macro name="show_dive_gauge"]
 
-[layopt layer="2" visible="true"]
-
-; いったん全部消す
-[freeimage layer="2" page="fore" name="dive_gauge_fill"]
-[freeimage layer="2" page="fore" name="dive_gauge_frame"]
-
-; ゲージを描画
+[iscript]
+TYRANO.kag.layer.getLayer("4", "fore")
+  .add(TYRANO.kag.layer.getLayer("2", "fore"))
+  .find(".dive_gauge_fill, .dive_gauge_frame")
+  .stop(true, true).css({visibility: "", opacity: 1});
+[endscript]
 [update_dive_gauge]
 
 [endmacro]
@@ -428,42 +519,52 @@ tf.place_title_x2_double = Math.max(60, 640 - (tf.place_title_line2.length * 30)
 
 [macro name="update_dive_gauge"]
 
-; 毎回、fillとframeを消して描き直す
-[freeimage layer="2" page="fore" name="dive_gauge_fill"]
-[freeimage layer="2" page="fore" name="dive_gauge_frame"]
-
-; 最大高さ250pxとして計算
+[layopt layer="4" visible="true"]
 [iscript]
-tf.dive_gauge_max_h = 250;
+(function () {
+  if (typeof f.mental_max === "undefined" || isNaN(f.mental_max) || f.mental_max <= 0) {
+    f.mental_max = 100;
+  }
+  if (typeof f.mental === "undefined" || isNaN(f.mental)) {
+    f.mental = f.mental_max;
+  }
 
-if (typeof f.mental_max === "undefined" || isNaN(f.mental_max) || f.mental_max <= 0) {
-  f.mental_max = 100;
-}
+  f.mental = Math.max(0, Math.min(f.mental_max, f.mental));
+  tf.dive_gauge_h = Math.floor(250 * f.mental / f.mental_max);
+  tf.dive_gauge_y = 405 - tf.dive_gauge_h;
 
-if (typeof f.mental === "undefined" || isNaN(f.mental)) {
-  f.mental = f.mental_max;
-}
+  var layer = TYRANO.kag.layer.getLayer("4", "fore");
+  var legacyGauge = TYRANO.kag.layer.getLayer("2", "fore")
+    .find(".dive_gauge_fill, .dive_gauge_frame");
+  if (layer.find(".dive_gauge_fill, .dive_gauge_frame").length) {
+    legacyGauge.remove();
+  } else {
+    layer.append(legacyGauge);
+  }
+  var fill = layer.find(".dive_gauge_fill");
+  tf.dive_gauge_needs_draw = !fill.length || !layer.find(".dive_gauge_frame").length;
 
-if (f.mental < 0) {
-  f.mental = 0;
-}
-
-if (f.mental > f.mental_max) {
-  f.mental = f.mental_max;
-}
-
-tf.dive_gauge_rate = f.mental / f.mental_max;
-tf.dive_gauge_h = Math.floor(tf.dive_gauge_max_h * tf.dive_gauge_rate);
-tf.dive_gauge_y = 155 + (tf.dive_gauge_max_h - tf.dive_gauge_h);
+  if (!tf.dive_gauge_needs_draw) {
+    fill.stop(true, false);
+    if (fill.css("visibility") === "hidden") {
+      fill.css({height: tf.dive_gauge_h, top: tf.dive_gauge_y});
+    } else {
+      fill.animate({height: tf.dive_gauge_h, top: tf.dive_gauge_y}, 1500, "linear");
+    }
+  }
+})();
 [endscript]
 
-; 残量がある時だけfillを表示
-[if exp="tf.dive_gauge_h > 0"]
-[image layer="2" page="fore" storage="default/dive_bar_fill.png" x="30" y="&tf.dive_gauge_y" width="25" height="&tf.dive_gauge_h" name="dive_gauge_fill"]
+[if exp="tf.dive_gauge_needs_draw"]
+[free layer="4" page="fore" name="dive_gauge_fill"]
+[free layer="4" page="fore" name="dive_gauge_frame"]
+[image layer="4" page="fore" storage="default/dive_bar_fill.png" x="30" y="&tf.dive_gauge_y" width="25" height="&tf.dive_gauge_h" name="dive_gauge_fill"]
+[image layer="4" page="fore" storage="default/dive_bar_frame.png" x="-20" y="100" width="120" height="350" name="dive_gauge_frame"]
+[iscript]
+TYRANO.kag.layer.getLayer("4", "fore").find(".dive_gauge_fill")
+  .css({height: tf.dive_gauge_h, top: tf.dive_gauge_y});
+[endscript]
 [endif]
-
-; 最後に外枠を重ねる
-[image layer="2" page="fore" storage="default/dive_bar_frame.png" x="-20" y="100" width="120" height="350" name="dive_gauge_frame"]
 
 [endmacro]
 
@@ -474,8 +575,10 @@ tf.dive_gauge_y = 155 + (tf.dive_gauge_max_h - tf.dive_gauge_h);
 
 [macro name="hide_dive_gauge"]
 
-[freeimage layer="2" page="fore" name="dive_gauge_fill"]
-[freeimage layer="2" page="fore" name="dive_gauge_frame"]
+[free layer="4" page="fore" name="dive_gauge_fill"]
+[free layer="4" page="fore" name="dive_gauge_frame"]
+[free layer="2" page="fore" name="dive_gauge_fill"]
+[free layer="2" page="fore" name="dive_gauge_frame"]
 
 [endmacro]
 
@@ -486,7 +589,9 @@ tf.dive_gauge_y = 155 + (tf.dive_gauge_max_h - tf.dive_gauge_h);
 
 [macro name="damage_flash"]
 
-[freeimage layer="2" page="fore" name="damage_flash_img"]
+[layopt layer="2" visible="true"]
+
+[free layer="2" page="fore" name="damage_flash_img"]
 
 [image layer="2" page="fore" storage="default/damage_flash.png" x="0" y="0" width="1280" height="720" name="damage_flash_img" time="500" wait="true"]
 
@@ -501,7 +606,7 @@ tf.dive_gauge_y = 155 + (tf.dive_gauge_max_h - tf.dive_gauge_h);
 [anim layer="2" name="damage_flash_img" opacity="0" time="900"]
 [wa]
 
-[freeimage layer="2" page="fore" name="damage_flash_img"]
+[free layer="2" page="fore" name="damage_flash_img"]
 
 [endmacro]
 
@@ -525,7 +630,7 @@ tf.dive_gauge_y = 155 + (tf.dive_gauge_max_h - tf.dive_gauge_h);
 
 [eval exp="f.mental_overlay_active = 1"]
 
-[freeimage layer="3" page="fore" name="mental_low_overlay"]
+[free layer="3" page="fore" name="mental_low_overlay"]
 
 ; まず画像を配置
 [image layer="3" page="fore" storage="default/mental_low_overlay.png" x="0" y="0" width="1280" height="720" name="mental_low_overlay" time="0" wait="false"]
@@ -535,7 +640,7 @@ tf.dive_gauge_y = 155 + (tf.dive_gauge_max_h - tf.dive_gauge_h);
 [wa]
 
 ; ここでじんわり表示
-[anim layer="3" name="mental_low_overlay" opacity="180" time="1200"]
+[anim layer="3" name="mental_low_overlay" opacity="130" time="1200"]
 [wa]
 
 [endif]
@@ -550,9 +655,10 @@ tf.dive_gauge_y = 155 + (tf.dive_gauge_max_h - tf.dive_gauge_h);
 [eval exp="f.mental_warning_done = 1"]
 
 [name_you]
+[layopt layer="message0" visible="true"]
 
 [tb_start_text mode=1]
-（精神の限界が近い…。）[p]
+（精神の限界が近い…）[p]
 [_tb_end_text]
 
 [endif]
@@ -569,7 +675,7 @@ tf.dive_gauge_y = 155 + (tf.dive_gauge_max_h - tf.dive_gauge_h);
 [anim layer="3" name="mental_low_overlay" opacity="0" time="800"]
 [wa]
 
-[freeimage layer="3" page="fore" name="mental_low_overlay"]
+[free layer="3" page="fore" name="mental_low_overlay"]
 
 [endif]
 
@@ -586,7 +692,7 @@ tf.dive_gauge_y = 155 + (tf.dive_gauge_max_h - tf.dive_gauge_h);
 [anim layer="3" name="mental_low_overlay" opacity="0" time="1000"]
 [wa]
 
-[freeimage layer="3" page="fore" name="mental_low_overlay"]
+[free layer="3" page="fore" name="mental_low_overlay"]
 
 [endmacro]
 
@@ -598,18 +704,60 @@ tf.dive_gauge_y = 155 + (tf.dive_gauge_max_h - tf.dive_gauge_h);
 
 [macro name="mental_damage"]
 
-[playse volume="100" time="0" buf="1" storage="心臓の鼓動.mp3"]
+[iscript]
+(function () {
+  var kag = TYRANO.kag;
+  var message = kag.layer.getLayer("message0", "fore");
+  tf.mental_damage_message_visible = message.css("display") !== "none" ||
+    message.data("mentalDamageWaitingForText") === true;
+  kag.off(".mentalDamageMessage");
+  message.removeData("mentalDamageWaitingForText");
+})();
+[endscript]
+[layopt layer="message0" visible="false"]
 
 [eval exp="f.mental -= parseInt(mp.value)"]
 
+[show_dive_gauge]
+[playse volume="100" time="0" buf="1" storage="heartbeat.mp3"]
 [damage_flash]
 
-[show_dive_gauge]
-
 [update_mental_warning]
+[layopt layer="message0" visible="false"]
 
 [if exp="f.mental <= 0"]
 [jump storage="gameover.ks" target="*gameover_start"]
+[endif]
+
+; 台詞が出るまで表示を戻さず、移動直前に残った枠が映るのを防ぐ。
+[if exp="tf.mental_damage_message_visible"]
+[iscript]
+(function () {
+  var kag = TYRANO.kag;
+  var message = kag.layer.getLayer("message0", "fore");
+  message.data("mentalDamageWaitingForText", true);
+
+  function cancelRestore() {
+    kag.off(".mentalDamageMessage");
+    message.removeData("mentalDamageWaitingForText");
+  }
+
+  kag.once("tag-text-message.mentalDamageMessage", function () {
+    cancelRestore();
+    message.css("display", "").attr("l_visible", "true");
+  }, {temp: true});
+
+  kag.on("tag-layopt.mentalDamageMessage", function (event) {
+    var pm = event.target;
+    var layer = pm.layer === "message" ? kag.stat.current_layer : pm.layer;
+    var page = pm.layer === "message" ? kag.stat.current_page : pm.page;
+    if (layer === "message0" && (!page || page === "fore") &&
+        (pm.visible === "true" || pm.visible === "false")) {
+      cancelRestore();
+    }
+  }, {temp: true});
+})();
+[endscript]
 [endif]
 
 [endmacro]
@@ -709,8 +857,8 @@ window.logosTimerStartTime = null;
 window.logosTimerDuration = null;
 [endscript]
 
-[freeimage layer="4" page="fore" name="logos_timer_frame"]
-[freeimage layer="4" page="fore" name="logos_timer_fill"]
+[free layer="4" page="fore" name="logos_timer_frame"]
+[free layer="4" page="fore" name="logos_timer_fill"]
 
 [endmacro]
 
@@ -735,8 +883,9 @@ if (window.logosBattleTimer && !window.logosBattleLocked) {
     window.logosTimerDuration = 10000;
   }
 
-  var elapsed = now - window.logosTimerStartTime;
-  window.logosTimerRemaining = Math.max(0, window.logosTimerDuration - elapsed);
+  var elapsed = Math.max(0, now - window.logosTimerStartTime);
+  // remaining は前回の再開時点の残り時間。duration は最初の制限時間を維持する。
+  window.logosTimerRemaining = Math.max(0, window.logosTimerRemaining - elapsed);
 
   clearTimeout(window.logosBattleTimer);
   window.logosBattleTimer = null;
@@ -757,7 +906,7 @@ tf.logos_timer_resume = 0;
 tf.logos_timer_fill_w = 600;
 tf.logos_timer_remaining_time = 0;
 
-if (window.logosTimerPaused === true && window.logosTimerRemaining > 0) {
+if (window.logosTimerPaused === true && !window.logosBattleLocked) {
 
   tf.logos_timer_resume = 1;
 
@@ -765,12 +914,8 @@ if (window.logosTimerPaused === true && window.logosTimerRemaining > 0) {
     window.logosTimerDuration = 10000;
   }
 
-  tf.logos_timer_fill_w = Math.floor(600 * (window.logosTimerRemaining / window.logosTimerDuration));
-
-  if (tf.logos_timer_fill_w < 1) {
-    tf.logos_timer_fill_w = 1;
-  }
-
+  window.logosTimerRemaining = Math.max(0, window.logosTimerRemaining);
+  tf.logos_timer_fill_w = Math.max(0, Math.min(600, Math.floor(600 * (window.logosTimerRemaining / window.logosTimerDuration))));
   tf.logos_timer_remaining_time = Math.floor(window.logosTimerRemaining);
 }
 [endscript]
@@ -781,8 +926,8 @@ if (window.logosTimerPaused === true && window.logosTimerRemaining > 0) {
 
 [stopanim layer="4" name="logos_timer_fill"]
 
-[freeimage layer="4" page="fore" name="logos_timer_frame"]
-[freeimage layer="4" page="fore" name="logos_timer_fill"]
+[free layer="4" page="fore" name="logos_timer_frame"]
+[free layer="4" page="fore" name="logos_timer_fill"]
 
 ; fillを先に表示
 [image layer="4" page="fore" storage="default/logos_timer_fill.png" x="340" y="26" width="&tf.logos_timer_fill_w" height="18" name="logos_timer_fill" time="0"]
@@ -796,7 +941,7 @@ if (window.logosTimerPaused === true && window.logosTimerRemaining > 0) {
 [iscript]
 window.logosTimerPaused = false;
 window.logosTimerStartTime = Date.now();
-window.logosTimerDuration = window.logosTimerRemaining;
+// 初回の制限時間を上書きしない。0秒もsetTimeoutで時間切れへ進める。
 
 window.logosBattleTimer = setTimeout(function(){
 
@@ -804,6 +949,8 @@ window.logosBattleTimer = setTimeout(function(){
 
     window.logosBattleLocked = true;
 
+    window.logosBattleTimer = null;
+    window.logosTimerRemaining = 0;
     TYRANO.kag.ftag.startTag("jump", {
       storage: window.logosTimerStorage,
       target: window.logosTimerTarget

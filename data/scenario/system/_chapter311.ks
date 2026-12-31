@@ -1,0 +1,5 @@
+[preload  storage="./data/fgimage/chara/15/scure-raged.png"  ]
+[preload  storage="./data/fgimage/chara/15/scure-normal.png"  ]
+[preload  storage="./data/fgimage/chara/15/scure-defeated.png"  ]
+[preload  storage="./data/bgimage/aoharu-theater_backstage-5.png"  ]
+[return]

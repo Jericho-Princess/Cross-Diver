@@ -3,7 +3,7 @@
 [call  storage="system/_chapter_init.ks"  target=""  ]
 [place_title text="＜祈りの丘＞公園"]
 
-[playbgm  volume="60"  time="2000"  loop="true"  storage="終焉の音.mp3"  fadein="true"  ]
+[playbgm  volume="60"  time="2000"  loop="true"  storage="Sound-of-Doom.mp3"  fadein="true"  ]
 [place_bg storage="prayers-park_entrance.png"]
 
 [name_clear]
@@ -20,7 +20,7 @@
 （この公園ができる前から、この土地で誰かが祈っていた。）[r]（何故かはわからないが、はっきりとわかる。）[p]
 [_tb_end_text]
 
-[chara_show  name="コタニ"  time="1000"  wait="true"  storage="chara/3/コタニ⑤微笑.png"  width="609"  height="916"  left="351"  top="26"  reflect="false"  ]
+[chara_show  name="コタニ"  time="1000"  wait="true"  storage="chara/3/kotani-5.png"  width="609"  height="916"  left="351"  top="26"  reflect="false"  ]
 [name_kotani]
 
 [tb_start_text mode=1 ]
@@ -38,8 +38,8 @@
 （アイツ、多分ここで祈ってるんだろうな…。）[p]
 [_tb_end_text]
 
-[chara_show  name="コタニ"  time="1000"  wait="false"  storage="chara/3/コタニ⑤微笑.png"  width="609"  height="916"  left="95"  top="33"  reflect="false"  ]
-[chara_show  name="リナ"  time="1000"  wait="true"  storage="chara/4/リナ①通常.png"  width="524"  height="789"  left="566"  top="135"  reflect="false"  ]
+[chara_show  name="コタニ"  time="1000"  wait="false"  storage="chara/3/kotani-5.png"  width="609"  height="916"  left="95"  top="33"  reflect="false"  ]
+[chara_show  name="リナ"  time="1000"  wait="true"  storage="chara/4/rina-1.png"  width="524"  height="789"  left="566"  top="135"  reflect="false"  ]
 [name_rina]
 
 [tb_start_text mode=1 ]
@@ -101,7 +101,7 @@
 でも神様はきっと信心深い人のことが好きなんだと思う。[r]で、私はそうじゃないからさ、あんまり好かれてないよ、きっとね…。[p]
 [_tb_end_text]
 
-[chara_mod  name="リナ"  time="600"  cross="true"  storage="chara/4/リナ②孤独.png"  ]
+[chara_mod  name="リナ"  time="200"  cross="true"  storage="chara/4/rina-2.png"  ]
 [jump  storage="chapter108.ks"  target="*question2"  ]
 *Q2
 
@@ -112,7 +112,7 @@
 [_tb_end_text]
 
 [tb_eval  exp="f.empathy+=1"  name="empathy"  cmd="+="  op="t"  val="1"  val_2="undefined"  ]
-[chara_mod  name="リナ"  time="300"  cross="true"  storage="chara/4/リナ①通常.png"  ]
+[chara_mod  name="リナ"  time="300"  cross="true"  storage="chara/4/rina-1.png"  ]
 [name_rina]
 
 [tb_start_text mode=1 ]
@@ -154,7 +154,7 @@
 [_tb_end_text]
 
 [tb_eval  exp="f.knowledge-=2"  name="knowledge"  cmd="-="  op="t"  val="2"  val_2="undefined"  ]
-[chara_mod  name="リナ"  time="600"  cross="true"  storage="chara/4/リナ⑥驚き.png"  ]
+[chara_mod  name="リナ"  time="200"  cross="true"  storage="chara/4/rina-6.png"  ]
 [name_rina]
 
 [tb_start_text mode=1 ]
@@ -162,7 +162,7 @@
 …。[p]
 [_tb_end_text]
 
-[chara_mod  name="リナ"  time="600"  cross="true"  storage="chara/4/リナ②孤独.png"  ]
+[chara_mod  name="リナ"  time="200"  cross="true"  storage="chara/4/rina-2.png"  ]
 [name_rina]
 
 [tb_start_text mode=1 ]
@@ -197,7 +197,7 @@
 
 [tb_eval  exp="f.empathy-=4"  name="empathy"  cmd="-="  op="t"  val="4"  val_2="undefined"  ]
 [tb_eval  exp="f.knowledge-=2"  name="knowledge"  cmd="-="  op="t"  val="2"  val_2="undefined"  ]
-[chara_mod  name="リナ"  time="600"  cross="true"  storage="chara/4/リナ⑥驚き.png"  ]
+[chara_mod  name="リナ"  time="200"  cross="true"  storage="chara/4/rina-6.png"  ]
 [name_rina]
 
 [tb_start_text mode=1 ]
@@ -205,7 +205,7 @@
 だって、お父さんと離婚した後もしっかり育ててくれたし、[r]お母さんには感謝してるよ。[p]
 [_tb_end_text]
 
-[chara_mod  name="リナ"  time="600"  cross="true"  storage="chara/4/リナ①通常.png"  ]
+[chara_mod  name="リナ"  time="200"  cross="true"  storage="chara/4/rina-1.png"  ]
 [tb_eval  exp="f.rina_heart-=3"  name="rina_heart"  cmd="-="  op="t"  val="3"  val_2="undefined"  ]
 [heart_close_notice]
 
@@ -303,7 +303,7 @@
 [jump  storage="chapter108.ks"  target="*dive"  ]
 *Q9f
 
-[chara_mod  name="リナ"  time="600"  cross="true"  storage="chara/4/リナ②孤独.png"  ]
+[chara_mod  name="リナ"  time="200"  cross="true"  storage="chara/4/rina-2.png"  ]
 [name_rina]
 
 [tb_start_text mode=1 ]
@@ -348,7 +348,7 @@
 [jump  storage="chapter108.ks"  target="*dive"  ]
 *Q11f
 
-[chara_mod  name="リナ"  time="600"  cross="true"  storage="chara/4/リナ②孤独.png"  ]
+[chara_mod  name="リナ"  time="200"  cross="true"  storage="chara/4/rina-2.png"  ]
 [name_rina]
 
 [tb_start_text mode=1 ]
@@ -376,7 +376,7 @@
 [jump  storage="chapter108.ks"  target="*dive"  ]
 *Q12f
 
-[chara_mod  name="リナ"  time="600"  cross="true"  storage="chara/4/リナ②孤独.png"  ]
+[chara_mod  name="リナ"  time="200"  cross="true"  storage="chara/4/rina-2.png"  ]
 [name_rina]
 
 [tb_start_text mode=1 ]

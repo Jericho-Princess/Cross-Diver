@@ -1,0 +1,7 @@
+[preload  storage="./data/fgimage/chara/16/Nazulva-raged.png"  ]
+[preload  storage="./data/fgimage/chara/16/Nazulva-normal.png"  ]
+[preload  storage="./data/bgimage/aoharu-theater_sound-2.png"  ]
+[preload  storage="./data/bgimage/black-screen.png"  ]
+[preload  storage="./data/fgimage/chara/16/Nazulva-defeated.png"  ]
+[preload  storage="./data/bgimage/aoharu-theater_sound-3.png"  ]
+[return]

@@ -12,7 +12,7 @@
 部屋に入ると家具はベッドと机ぐらいしかない。[r]まるでビジネスホテルのようだ。[p]
 [_tb_end_text]
 
-[chara_show  name="コタニ"  time="1000"  wait="true"  storage="chara/3/コタニ②笑顔.png"  width="675"  height="1014"  left="338"  top="39"  reflect="false"  ]
+[chara_show  name="コタニ"  time="1000"  wait="true"  storage="chara/3/kotani-2.png"  width="675"  height="1014"  left="338"  top="39"  reflect="false"  ]
 [name_kotani]
 
 [tb_start_text mode=1 ]
@@ -23,22 +23,22 @@
 [name_you]
 
 [tb_start_text mode=1 ]
-連絡か…悪いけど、俺はこのエリアの端末を持ってないんだ。[p]
+連絡か…悪いけど、俺は自分の端末を持ってないんだ。[r]前に所属していた場所では、あまり端末は持たない方が良いと言われて…[p]
+それが習慣になって、今でも持ってないんだ。必要性は感じているが…[p]
+
 [_tb_end_text]
 
-[name_clear]
-
-[tb_start_text mode=1 ]
-そう。自分がいたエリアでは、こことはまた＜違う方法＞で仲間と連絡していたのだ。[p]
-コタニはそれを聞いて驚いていた。[p]
-[_tb_end_text]
-
-[chara_mod  name="コタニ"  time="600"  cross="true"  storage="chara/3/コタニ④驚き.png"  ]
+[chara_mod  name="コタニ"  time="200"  cross="true"  storage="chara/3/kotani-4.png"  ]
 [name_kotani]
 
 [tb_start_text mode=1 ]
 えっ、マジすか！？[p]
 …ってことは、やっぱりこれを持つのが決まってたワケかも？[p]
+[_tb_end_text]
+
+[chara_mod  name="コタニ"  time="200"  cross="true"  storage="chara/3/kotani-2.png"  ]
+[tb_start_text mode=1 ]
+…ってことは、やっぱりこれを持つのが決まってたワケかもね？[p]
 [_tb_end_text]
 
 [tb_image_show  time="0"  storage="default/item-frame.png"  width="424"  height="424"  x="818"  y="60"  _clickable_img=""  name="img_15"  ]
@@ -55,7 +55,7 @@
 これは…誰の物だ？俺が使っていいのか？[p]
 [_tb_end_text]
 
-[chara_mod  name="コタニ"  time="600"  cross="true"  storage="chara/3/コタニ⑤微笑.png"  ]
+[chara_mod  name="コタニ"  time="200"  cross="true"  storage="chara/3/kotani-5.png"  ]
 [name_kotani]
 
 [tb_start_text mode=1 ]
@@ -81,7 +81,7 @@ IDは[font color=#FFF100]  ＜Sabrina109＞ [resetfont] 。[r]持ち主はどう
 [_tb_end_text]
 
 [tb_image_hide  time="1000"  ]
-[chara_mod  name="コタニ"  time="600"  cross="true"  storage="chara/3/コタニ⑤微笑.png"  ]
+[chara_mod  name="コタニ"  time="200"  cross="true"  storage="chara/3/kotani-5.png"  ]
 [name_kotani]
 
 [tb_start_text mode=1 ]
@@ -166,7 +166,7 @@ IDは[font color=#FFF100]  ＜Sabrina109＞ [resetfont] 。[r]持ち主はどう
 何か、俺について聞かされていないか…？[p]
 [_tb_end_text]
 
-[chara_mod  name="コタニ"  time="600"  cross="true"  storage="chara/3/コタニ③爆笑.png"  ]
+[chara_mod  name="コタニ"  time="200"  cross="true"  storage="chara/3/kotani-3.png"  ]
 [name_kotani]
 
 [tb_start_text mode=1 ]
@@ -177,7 +177,7 @@ IDは[font color=#FFF100]  ＜Sabrina109＞ [resetfont] 。[r]持ち主はどう
 [jump  storage="chapter104.ks"  target="*common"  ]
 *common
 
-[chara_mod  name="コタニ"  time="600"  cross="true"  storage="chara/3/コタニ⑤微笑.png"  ]
+[chara_mod  name="コタニ"  time="200"  cross="true"  storage="chara/3/kotani-5.png"  ]
 [name_kotani]
 
 [tb_start_text mode=1 ]
@@ -185,7 +185,7 @@ IDは[font color=#FFF100]  ＜Sabrina109＞ [resetfont] 。[r]持ち主はどう
 じゃあね、シャローム！！[p]
 [_tb_end_text]
 
-[playse  volume="100"  time="0"  buf="0"  storage="玄関ドアを開ける.mp3"  fadein="false"  ]
+[playse  volume="100"  time="0"  buf="0"  storage="front-door-open.mp3"  fadein="false"  ]
 [chara_hide  name="コタニ"  time="1000"  wait="true"  pos_mode="true"  ]
 [name_clear]
 

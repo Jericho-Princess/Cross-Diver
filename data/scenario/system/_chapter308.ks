@@ -1,0 +1,7 @@
+[preload  storage="./data/fgimage/chara/14/aoharu-1.png"  ]
+[preload  storage="./data/fgimage/chara/14/aoharu-2.png"  ]
+[preload  storage="./data/fgimage/chara/14/aoharu-3.png"  ]
+[preload  storage="./data/fgimage/chara/14/aoharu-5.png"  ]
+[preload  storage="./data/fgimage/chara/14/aoharu-6.png"  ]
+[preload  storage="./data/bgimage/black-screen.png"  ]
+[return]

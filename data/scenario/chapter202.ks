@@ -9,6 +9,8 @@
 
 [eval exp="f.ch2_street_done = 0"]
 
+[eval exp="f.ch2_watari_met = 0"]
+
 [eval exp="f.ch2_book1_done = 0"]
 
 [eval exp="f.ch2_book2_done = 0"]
@@ -47,7 +49,7 @@
 
 [place_title text="街の広場"]
 
-[playbgm  volume="70"  time="1000"  loop="true"  storage="music.m4a"  fadein="true"  ]
+[playbgm  volume="70"  time="1000"  loop="true"  storage="town_square.mp3"  fadein="true"  ]
 [place_bg storage="town_square.png"]
 
 [name_clear]
@@ -179,7 +181,7 @@
 （このエリアの牧師や伝道師に関しての情報はほとんど持っていない。）[r]（良い機会だ、少し話しかけてみよう。）[p]
 [_tb_end_text]
 
-[chara_show  name="ワタリ"  time="1000"  wait="true"  storage="chara/6/ワタリ①.png"  width="734"  height="1106"  left="305"  top="57"  reflect="false"  ]
+[chara_show  name="ワタリ"  time="1000"  wait="true"  storage="chara/6/watari-1.png"  width="734"  height="1106"  left="305"  top="57"  reflect="false"  ]
 [name_watari]
 
 [tb_start_text mode=1 ]
@@ -187,6 +189,8 @@
 私は[font color=#FFF100] ＜ワタリ＞ [resetfont]と申します。[p]
 聖書に興味をお持ちですか？[r]それともすでにクリスチャンになっている方？[p]
 [_tb_end_text]
+
+[eval exp="f.ch2_watari_met = 1"]
 
 [name_you]
 

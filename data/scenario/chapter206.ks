@@ -17,7 +17,7 @@
 
 [place_bg storage="room205.png"]
 
-[playse  volume="100"  time="1000"  buf="0"  storage="決定ボタンを押す53.mp3"  loop="true"  ]
+[playse  volume="100"  time="1000"  buf="0"  storage="button-confirm-53.mp3"  loop="true"  ]
 [name_clear]
 
 [tb_start_text mode=1 ]
@@ -61,13 +61,13 @@
 [tb_image_hide  time="1000"  ]
 [place_title text="焼肉店＜夢華宴＞"]
 
-[playbgm  volume="60"  time="1000"  loop="true"  storage="ジングル＆ループ006.mp3"  fadein="true"  ]
+[playbgm  volume="60"  time="1000"  loop="true"  storage="Jingle-Loop006.mp3"  fadein="true"  ]
 [place_bg storage="yumekaen_1.png"]
 
 [name_clear]
 
 [tb_start_text mode=1 ]
-ここが夢華宴だ。[r]もう少し遅い時間に来たら混んでいたかもしれないが、今は空いているようだ。[p]
+ここが夢華宴（ユメカエン）だ。[r]もう少し遅い時間に来たら混んでいたかもしれないが、今は空いているようだ。[p]
 店内は煙が立ち込めており、炭火焼の匂いに満ちている。[p]
 [_tb_end_text]
 

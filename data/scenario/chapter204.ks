@@ -3,7 +3,7 @@
 [call  storage="system/_chapter_init.ks"  target=""  ]
 [place_title text=""]
 
-[playbgm  volume="50"  time="1000"  loop="true"  storage="ブレンド.mp3"  fadein="true"  ]
+[playbgm  volume="50"  time="1000"  loop="true"  storage="Blend.mp3"  fadein="true"  ]
 [place_bg storage="room205.png"]
 
 [name_clear]
@@ -191,7 +191,7 @@
 そうです。神様を信じているクリスチャンです。[p]
 [_tb_end_text]
 
-[chara_mod  name="ノダ"  time="600"  cross="true"  storage="chara/9/noda-3.png"  ]
+[chara_mod  name="ノダ"  time="200"  cross="true"  storage="chara/9/noda-3.png"  ]
 [heart_close_notice]
 
 [name_noda]
@@ -209,7 +209,7 @@
 それに最初からクリスチャンだったわけじゃないですよ。[p]
 [_tb_end_text]
 
-[chara_mod  name="ノダ"  time="600"  cross="true"  storage="chara/9/noda-1.png"  ]
+[chara_mod  name="ノダ"  time="200"  cross="true"  storage="chara/9/noda-1.png"  ]
 [name_noda]
 
 [tb_start_text mode=1 ]
@@ -229,7 +229,7 @@
 
 [tb_eval  exp="f.knowledge+=1"  name="knowledge"  cmd="+="  op="t"  val="1"  val_2="undefined"  ]
 [tb_eval  exp="f.noda_heart+=5"  name="noda_heart"  cmd="+="  op="t"  val="5"  val_2="undefined"  ]
-[chara_mod  name="ノダ"  time="600"  cross="true"  storage="chara/9/noda-2.png"  ]
+[chara_mod  name="ノダ"  time="200"  cross="true"  storage="chara/9/noda-2.png"  ]
 [heart_open_notice]
 
 [name_noda]
@@ -277,7 +277,7 @@
 いや、好きではあるけど、あまり詳しくはないかな…。[r]俺はこのコーヒー嫌いじゃない。それぐらいの感想ですね。[p]
 [_tb_end_text]
 
-[chara_mod  name="ノダ"  time="600"  cross="true"  storage="chara/9/noda-2.png"  ]
+[chara_mod  name="ノダ"  time="200"  cross="true"  storage="chara/9/noda-2.png"  ]
 [name_noda]
 
 [tb_start_text mode=1 ]
@@ -319,7 +319,7 @@
 そうでしょ？だから色んな経験が大事。良いことも悪いこともね。[p]
 [_tb_end_text]
 
-[chara_mod  name="ノダ"  time="600"  cross="true"  storage="chara/9/noda-2.png"  ]
+[chara_mod  name="ノダ"  time="200"  cross="true"  storage="chara/9/noda-2.png"  ]
 [tb_start_text mode=1 ]
 あ、そうだ！！[p]
 明日の夜、時間あるかな？[r]仲良くなったついでに食事でもどう？焼肉とか好き？[p]

@@ -1,3 +1,4 @@
+[preload  storage="./data/fgimage/default/item-frame-wide.png"  ]
 [preload  storage="./data/fgimage/default/noda-daughter.png"  ]
 [preload  storage="./data/fgimage/default/exhibit1.png"  ]
 [preload  storage="./data/bgimage/noda-hospital_ward-door.png"  ]

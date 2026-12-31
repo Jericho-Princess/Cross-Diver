@@ -12,14 +12,14 @@
 
 [eval exp="f.demon_hunter = 100"]
 
-[playse  volume="15"  time="500"  buf="0"  storage="呼吸音.mp3"  loop="true"  ]
+[playse  volume="15"  time="500"  buf="0"  storage="breathing.mp3"  loop="true"  ]
 [hide_dive_gauge]
 
 [scene_clear]
 
 [place_title text="ノダの心の世界/n１Ｆ　手術室"]
 
-[playbgm  volume="50"  time="300"  loop="true"  storage="不気味な街灯.mp3"  fadein="false"  ]
+[playbgm  volume="50"  time="300"  loop="true"  storage="Eerie-Streetlight.mp3"  fadein="false"  ]
 [wait  time="500"  ]
 [place_bg storage="noda-hospital_battle1.png"]
 
@@ -84,7 +84,7 @@
 
 [mental_damage value="2"]
 
-[playbgm  volume="70"  time="0"  loop="true"  storage="蠢く.mp3"  fadein="false"  ]
+[playbgm  volume="70"  time="0"  loop="true"  storage="Writhe.mp3"  fadein="false"  ]
 [bg  time="300"  method="crossfade"  storage="noda-hospital_battle2.png"  ]
 [chara_show  name="狩人の悪霊"  time="3000"  wait="false"  storage="chara/10/hunter-normal.png"  width="817"  height="817"  left="186"  top="53"  reflect="false"  ]
 [name_clear]
@@ -574,7 +574,7 @@
 イエスキリストの御名により命じる。[r]出ていけ！！[p]
 [_tb_end_text]
 
-[playse  volume="80"  time="1000"  buf="3"  storage="雷魔法.mp3"  ]
+[playse  volume="80"  time="1000"  buf="3"  storage="thunder-magic.mp3"  ]
 [tb_eval  exp="f.faith+=1"  name="faith"  cmd="+="  op="t"  val="1"  val_2="undefined"  ]
 [tb_eval  exp="f.demon_hunter-=20"  name="demon_hunter"  cmd="-="  op="t"  val="20"  val_2="undefined"  ]
 [if exp="f.demon_hunter < 0"]
@@ -630,7 +630,7 @@
 イエスキリストの御名により命じる。[r]出ていけ！！[p]
 [_tb_end_text]
 
-[playse  volume="100"  time="1000"  buf="3"  storage="雷魔法.mp3"  ]
+[playse  volume="100"  time="1000"  buf="3"  storage="thunder-magic.mp3"  ]
 [chara_mod  name="狩人の悪霊"  time="400"  cross="true"  storage="chara/10/hunter-rage.png"  ]
 [name_dhunter]
 
@@ -717,7 +717,7 @@
 イエスキリストの御名により命じる。[r]出ていけ！！[p]
 [_tb_end_text]
 
-[playse  volume="100"  time="1000"  buf="3"  storage="雷魔法.mp3"  ]
+[playse  volume="100"  time="1000"  buf="3"  storage="thunder-magic.mp3"  ]
 [chara_mod  name="狩人の悪霊"  time="400"  cross="true"  storage="chara/10/hunter-rage.png"  ]
 [tb_eval  exp="f.demon_hunter-=25"  name="demon_hunter"  cmd="-="  op="t"  val="25"  val_2="undefined"  ]
 [name_dhunter]
@@ -899,7 +899,7 @@
 
 [tb_eval  exp="f.faith+=1"  name="faith"  cmd="+="  op="t"  val="1"  val_2="undefined"  ]
 [tb_eval  exp="f.demon_hunter-=25"  name="demon_hunter"  cmd="-="  op="t"  val="25"  val_2="undefined"  ]
-[playse  volume="100"  time="1000"  buf="3"  storage="雷魔法.mp3"  ]
+[playse  volume="100"  time="1000"  buf="3"  storage="thunder-magic.mp3"  ]
 [chara_mod  name="狩人の悪霊"  time="400"  cross="true"  storage="chara/10/hunter-rage.png"  ]
 [name_dhunter]
 
@@ -984,7 +984,7 @@
 イエスキリストの御名により命じる。[r]出ていけ！！[p]
 [_tb_end_text]
 
-[playse  volume="100"  time="1000"  buf="3"  storage="雷魔法.mp3"  ]
+[playse  volume="100"  time="1000"  buf="3"  storage="thunder-magic.mp3"  ]
 [tb_eval  exp="f.faith+=1"  name="faith"  cmd="+="  op="t"  val="1"  val_2="undefined"  ]
 [tb_eval  exp="f.knowledge+=3"  name="knowledge"  cmd="+="  op="t"  val="3"  val_2="undefined"  ]
 [tb_eval  exp="f.demon_hunter-=20"  name="demon_hunter"  cmd="-="  op="t"  val="20"  val_2="undefined"  ]
@@ -1022,7 +1022,7 @@
 
 [tb_eval  exp="f.faith+=1"  name="faith"  cmd="+="  op="t"  val="1"  val_2="undefined"  ]
 [tb_eval  exp="f.demon_hunter-=25"  name="demon_hunter"  cmd="-="  op="t"  val="25"  val_2="undefined"  ]
-[playse  volume="100"  time="1000"  buf="3"  storage="雷魔法.mp3"  ]
+[playse  volume="100"  time="1000"  buf="3"  storage="thunder-magic.mp3"  ]
 [chara_mod  name="狩人の悪霊"  time="400"  cross="true"  storage="chara/10/hunter-rage.png"  ]
 [name_dhunter]
 
@@ -1087,7 +1087,7 @@
 
 [tb_eval  exp="f.faith+=1"  name="faith"  cmd="+="  op="t"  val="1"  val_2="undefined"  ]
 [tb_eval  exp="f.demon_hunter-=25"  name="demon_hunter"  cmd="-="  op="t"  val="25"  val_2="undefined"  ]
-[playse  volume="100"  time="1000"  buf="3"  storage="雷魔法.mp3"  ]
+[playse  volume="100"  time="1000"  buf="3"  storage="thunder-magic.mp3"  ]
 [chara_mod  name="狩人の悪霊"  time="400"  cross="true"  storage="chara/10/hunter-rage.png"  ]
 [name_dhunter]
 
@@ -1249,7 +1249,7 @@
 
 [tb_eval  exp="f.faith+=1"  name="faith"  cmd="+="  op="t"  val="1"  val_2="undefined"  ]
 [tb_eval  exp="f.demon_hunter-=5"  name="demon_hunter"  cmd="-="  op="t"  val="5"  val_2="undefined"  ]
-[playse  volume="100"  time="1000"  buf="3"  storage="雷魔法.mp3"  ]
+[playse  volume="100"  time="1000"  buf="3"  storage="thunder-magic.mp3"  ]
 [chara_mod  name="狩人の悪霊"  time="1000"  cross="true"  storage="chara/10/hunter-rage.png"  ]
 [name_dhunter]
 
@@ -1363,7 +1363,7 @@
 イエスの御名によって命じる。ここから立ち去れ。[p]
 [_tb_end_text]
 
-[playse  volume="100"  time="1000"  buf="3"  storage="雷魔法.mp3"  ]
+[playse  volume="100"  time="1000"  buf="3"  storage="thunder-magic.mp3"  ]
 [tb_image_hide  time="1000"  ]
 [name_dhunter]
 
@@ -1386,7 +1386,7 @@
 イエスの御名によって命じる。ここから立ち去れ！！[p]
 [_tb_end_text]
 
-[playse  volume="100"  time="1000"  buf="3"  storage="雷魔法.mp3"  ]
+[playse  volume="100"  time="1000"  buf="3"  storage="thunder-magic.mp3"  ]
 [stopbgm  time="1000"  fadeout="true"  ]
 [chara_mod  name="狩人の悪霊"  time="2000"  cross="true"  storage="chara/10/hunter-defeated.png"  ]
 [name_dhunter]
@@ -1404,8 +1404,8 @@
 狩人の悪霊は塵になって消えていく。[p]
 [_tb_end_text]
 
-[playse  volume="100"  time="1000"  buf="1"  storage="鉄の扉を開ける.mp3"  ]
-[playse  volume="100"  time="500"  buf="3"  storage="風が吹く.mp3"  fadein="true"  loop="true"  ]
+[playse  volume="100"  time="1000"  buf="1"  storage="iron-door-open.mp3"  ]
+[playse  volume="100"  time="500"  buf="3"  storage="wind-blowing.mp3"  fadein="true"  loop="true"  ]
 [name_clear]
 
 [tb_start_text mode=1 ]

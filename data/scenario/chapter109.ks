@@ -15,7 +15,7 @@
 
 [eval exp="f.mental_max = 100"]
 
-[playse  volume="15"  time="1000"  buf="0"  storage="呼吸音.mp3"  loop="true"  fadein="true"  ]
+[playse  volume="15"  time="1000"  buf="0"  storage="breathing.mp3"  loop="true"  fadein="true"  ]
 [place_title text=""]
 
 [place_bg storage="dive-door.png"]
@@ -66,10 +66,10 @@
 [jump  storage="chapter109.ks"  target="*howtocommon"  ]
 *howtocommon
 
-[playse  volume="100"  time="0"  buf="2"  storage="鉄の扉を開ける.mp3"  ]
+[playse  volume="100"  time="0"  buf="2"  storage="iron-door-open.mp3"  ]
 [place_title text="＜リナ＞心の世界"]
 
-[playbgm  volume="80"  time="1000"  loop="true"  storage="軋み.mp3"  ]
+[playbgm  volume="80"  time="1000"  loop="true"  storage="Creak.mp3"  ]
 [place_bg storage="rina-home.png"]
 
 [eval exp="f.mental = 100"]
@@ -231,7 +231,7 @@
 とりあえず、１番近くにあったドアに手を伸ばした。[p]
 [_tb_end_text]
 
-[playse  volume="100"  time="0"  buf="1"  storage="開かないドアノブ.mp3"  ]
+[playse  volume="100"  time="0"  buf="1"  storage="door-handle-locked.mp3"  ]
 [wait  time="1500"  ]
 [name_clear]
 
@@ -291,7 +291,7 @@
 心を閉ざした人間はこういう場所に惹かれることが多いものだ。[p]
 [_tb_end_text]
 
-[playse  volume="50"  time="0"  buf="2"  storage="女性の泣く声.mp3"  fadein="false"  ]
+[playse  volume="50"  time="0"  buf="2"  storage="woman-crying.mp3"  fadein="false"  ]
 [wait  time="3000"  ]
 [tb_start_text mode=1 ]
 その時、誰かの声がした。[r]女の子が泣いているような、そんな声だった。[p]
@@ -306,7 +306,7 @@
 [s  ]
 *open
 
-[playse  volume="100"  time="1000"  buf="2"  storage="引き戸を開ける.mp3"  ]
+[playse  volume="100"  time="1000"  buf="2"  storage="sliding-door-open.mp3"  ]
 [wait  time="500"  ]
 [bg  time="1000"  method="crossfade"  storage="rina-home_garage2.png"  ]
 [name_clear]
@@ -635,6 +635,6 @@
 
 [stopse  time="0"  buf="0"  ]
 [stopbgm  time="500"  ]
-[playse  volume="100"  time="0"  buf="0"  storage="玄関ドアを開ける.mp3"  ]
+[playse  volume="100"  time="0"  buf="0"  storage="front-door-open.mp3"  ]
 [wait  time="1500"  ]
 [jump  storage="chapter110.ks"  target=""  ]

@@ -2,7 +2,7 @@
 
 *start
 
-[playse  volume="100"  time="1000"  buf="0"  storage="決定ボタン.mp3"  ]
+[playse  volume="100"  time="1000"  buf="0"  storage="button-confirm.mp3"  ]
 [cm  ]
 [bg  time="1000"  method="crossfade"  storage="black-screen.png"  ]
 [tb_image_hide  time="1000"  ]

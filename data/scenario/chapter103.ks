@@ -3,7 +3,7 @@
 [call  storage="system/_chapter_init.ks"  target=""  ]
 [place_title text="メゾン・ド・オリーブ"]
 
-[playbgm  volume="70"  time="1500"  loop="true"  storage="調査ファイル03.mp3"  fadein="true"  ]
+[playbgm  volume="70"  time="1500"  loop="true"  storage="dbd-file-03.mp3"  fadein="true"  ]
 [place_bg storage="maison-de-olive.png"]
 
 [name_clear]
@@ -15,14 +15,14 @@
 駐車場をうろうろしていると、近くの軽自動車から１人の男性が出てきた。[p]
 [_tb_end_text]
 
-[chara_show  name="コタニ"  time="1000"  wait="true"  storage="chara/3/コタニ①通常.png"  width="714"  height="1073"  left="319"  top="22"  reflect="false"  ]
+[chara_show  name="コタニ"  time="1000"  wait="true"  storage="chara/3/kotani-1.png"  width="714"  height="1073"  left="319"  top="22"  reflect="false"  ]
 [name_kotani]
 
 [tb_start_text mode=1 ]
 お疲れーッす。この街に遣わされた人ですよね？[p]
 [_tb_end_text]
 
-[chara_mod  name="コタニ"  time="600"  cross="true"  storage="chara/3/コタニ③爆笑.png"  ]
+[chara_mod  name="コタニ"  time="200"  cross="true"  storage="chara/3/kotani-3.png"  ]
 [name_kotani]
 
 [tb_start_text mode=1 ]
@@ -42,7 +42,7 @@
 あ、「さん」はいらないですよ。コタニでいいですよ。[p]
 [_tb_end_text]
 
-[chara_mod  name="コタニ"  time="600"  cross="true"  storage="chara/3/コタニ⑥饒舌.png"  ]
+[chara_mod  name="コタニ"  time="200"  cross="true"  storage="chara/3/kotani-6.png"  ]
 [name_kotani]
 
 [tb_start_text mode=1 ]

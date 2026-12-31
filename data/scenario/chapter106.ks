@@ -16,7 +16,7 @@
 [playbgm  volume="70"  time="1000"  loop="true"  storage="music.m4a"  fadein="true"  ]
 [place_bg storage="town_square.png"]
 
-[chara_show  name="コタニ"  time="1000"  wait="true"  storage="chara/3/コタニ①通常.png"  width="612"  height="920"  left="388"  top="41"  reflect="false"  ]
+[chara_show  name="コタニ"  time="1000"  wait="true"  storage="chara/3/kotani-1.png"  width="612"  height="920"  left="388"  top="41"  reflect="false"  ]
 [name_kotani]
 
 [tb_start_text mode=1 ]
@@ -53,7 +53,7 @@
 [playbgm  volume="40"  time="1000"  loop="true"  storage="Sweet-vermouth.mp3"  fadein="true"  ]
 [place_bg storage="shopping-mall_entrance.png"]
 
-[chara_show  name="コタニ"  time="1000"  wait="true"  storage="chara/3/コタニ①通常.png"  width="714"  height="1073"  left="327"  top="40"  reflect="false"  ]
+[chara_show  name="コタニ"  time="1000"  wait="true"  storage="chara/3/kotani-1.png"  width="714"  height="1073"  left="327"  top="40"  reflect="false"  ]
 [name_kotani]
 
 [tb_start_text mode=1 ]
@@ -77,7 +77,7 @@
 [wait  time="500"  ]
 [bg  time="1500"  method="crossfade"  storage="shopping-mall_market.png"  ]
 [tb_show_message_window  ]
-[chara_show  name="コタニ"  time="1000"  wait="true"  storage="chara/3/コタニ④驚き.png"  width="792"  height="1188"  left="265"  top="41"  reflect="false"  ]
+[chara_show  name="コタニ"  time="1000"  wait="true"  storage="chara/3/kotani-4.png"  width="792"  height="1188"  left="265"  top="41"  reflect="false"  ]
 [name_kotani]
 
 [tb_start_text mode=1 ]
@@ -90,7 +90,7 @@
 食べるためだろ？[r]この小さい袋はとりあえず今日と明日の分になるだろう。[r]このでかい袋はストック用、まぁ１週間分かな。[p]
 [_tb_end_text]
 
-[chara_mod  name="コタニ"  time="600"  cross="true"  storage="chara/3/コタニ③爆笑.png"  ]
+[chara_mod  name="コタニ"  time="200"  cross="true"  storage="chara/3/kotani-3.png"  ]
 [name_kotani]
 
 [tb_start_text mode=1 ]
@@ -105,7 +105,7 @@
 それじゃあ、カフェでも行こうか。コタニともゆっくり話をしたいし。[p]
 [_tb_end_text]
 
-[chara_mod  name="コタニ"  time="500"  cross="true"  storage="chara/3/コタニ⑤微笑.png"  ]
+[chara_mod  name="コタニ"  time="500"  cross="true"  storage="chara/3/kotani-5.png"  ]
 [name_kotani]
 
 [tb_start_text mode=1 ]
@@ -121,7 +121,7 @@
 [chara_hide  name="コタニ"  time="1000"  wait="true"  pos_mode="true"  ]
 [place_title text="カフェテリア"]
 
-[playbgm  volume="50"  time="1000"  loop="true"  storage="ジングル＆ループ006.mp3"  fadein="true"  ]
+[playbgm  volume="50"  time="1000"  loop="true"  storage="Jingle-Loop006.mp3"  fadein="true"  ]
 [place_bg storage="shopping-mall_cafe.png"]
 
 [name_clear]
@@ -131,7 +131,7 @@
 俺たちはそこで、しばらく他愛もない話をして盛り上がった。[p]
 [_tb_end_text]
 
-[chara_show  name="コタニ"  time="1000"  wait="true"  storage="chara/3/コタニ⑤微笑.png"  width="868"  height="1304"  left="245"  top="47"  reflect="false"  ]
+[chara_show  name="コタニ"  time="1000"  wait="true"  storage="chara/3/kotani-5.png"  width="868"  height="1304"  left="245"  top="47"  reflect="false"  ]
 [name_kotani]
 
 [tb_start_text mode=1 ]
@@ -270,7 +270,7 @@
 そう、そんな感じね。[p]
 [_tb_end_text]
 
-[chara_mod  name="コタニ"  time="600"  cross="true"  storage="chara/3/コタニ⑥饒舌.png"  ]
+[chara_mod  name="コタニ"  time="200"  cross="true"  storage="chara/3/kotani-6.png"  ]
 [name_kotani]
 
 [tb_start_text mode=1 ]
@@ -279,7 +279,7 @@
 予定とか空いてるかな？ちょっとすぐ連絡してみるね。[p]
 [_tb_end_text]
 
-[chara_mod  name="コタニ"  time="600"  cross="true"  storage="chara/3/コタニ⑧通話.png"  ]
+[chara_mod  name="コタニ"  time="200"  cross="true"  storage="chara/3/kotani-7.png"  ]
 [tb_start_text mode=1 ]
 あ、もしもし？コタニだけど？[r]今、大丈夫？[p]
 あ、いや、この前の登山の話じゃなくてさ…[p]
@@ -323,7 +323,7 @@
 [playbgm  volume="100"  time="1000"  loop="true"  storage="music.m4a"  fadein="true"  ]
 [place_bg storage="town_square.png"]
 
-[chara_show  name="コタニ"  time="1000"  wait="true"  storage="chara/3/コタニ⑤微笑.png"  width="766"  height="1150"  left="280"  top="41"  reflect="false"  ]
+[chara_show  name="コタニ"  time="1000"  wait="true"  storage="chara/3/kotani-5.png"  width="766"  height="1150"  left="280"  top="41"  reflect="false"  ]
 [name_kotani]
 
 [tb_start_text mode=1 ]
@@ -336,7 +336,7 @@
 あのさ…本当に俺で良かったのか…？[p]
 [_tb_end_text]
 
-[chara_mod  name="コタニ"  time="600"  cross="true"  storage="chara/3/コタニ④驚き.png"  ]
+[chara_mod  name="コタニ"  time="200"  cross="true"  storage="chara/3/kotani-4.png"  ]
 [name_kotani]
 
 [tb_start_text mode=1 ]
@@ -349,7 +349,7 @@
 あ、いや、何でもない…。[p]
 [_tb_end_text]
 
-[chara_mod  name="コタニ"  time="600"  cross="true"  storage="chara/3/コタニ③爆笑.png"  ]
+[chara_mod  name="コタニ"  time="200"  cross="true"  storage="chara/3/kotani-3.png"  ]
 [name_kotani]
 
 [tb_start_text mode=1 ]

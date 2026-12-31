@@ -4,7 +4,7 @@
 
 
 		
-			[position page=fore frame="041.png" margint=80 marginl=50 marginr=50 marginb=80 vertical=false opacity="200" ]
+			[position page=fore frame="041.png" margint=80 marginl=50 marginr=110 marginb=80 vertical=false opacity="200" ]
 		
 
 		[ptext name="chara_name_area" layer="message0" color=0xFFFFFF size=26 x=140 y=445 bold="bold" edge="" shadow=""]

@@ -3,7 +3,7 @@
 [call  storage="system/_chapter_init.ks"  target=""  ]
 [place_title text="＜祈りの丘＞公園"]
 
-[playbgm  volume="60"  time="2000"  loop="true"  storage="終焉の音.mp3"  fadein="true"  ]
+[playbgm  volume="60"  time="2000"  loop="true"  storage="Sound-of-Doom.mp3"  fadein="true"  ]
 [place_bg storage="prayers-park.png"]
 
 [name_clear]
@@ -58,7 +58,7 @@
 夢とかありますか？[p]
 [_tb_end_text]
 
-[chara_mod  name="ノダ"  time="600"  cross="true"  storage="chara/9/noda-5.png"  ]
+[chara_mod  name="ノダ"  time="200"  cross="true"  storage="chara/9/noda-5.png"  ]
 [heart_open_notice]
 
 [tb_eval  exp="f.passion+=3"  name="passion"  cmd="+="  op="t"  val="3"  val_2="undefined"  ]
@@ -87,7 +87,7 @@
 
 [tb_eval  exp="f.empathy-=4"  name="empathy"  cmd="-="  op="t"  val="4"  val_2="undefined"  ]
 [tb_eval  exp="f.noda_heart-=5"  name="noda_heart"  cmd="-="  op="t"  val="5"  val_2="undefined"  ]
-[chara_mod  name="ノダ"  time="600"  cross="true"  storage="chara/9/noda-6.png"  ]
+[chara_mod  name="ノダ"  time="200"  cross="true"  storage="chara/9/noda-6.png"  ]
 [name_noda]
 
 [tb_start_text mode=1 ]
@@ -106,7 +106,7 @@
 
 [tb_eval  exp="f.noda_heart-=5"  name="noda_heart"  cmd="-="  op="t"  val="5"  val_2="undefined"  ]
 [tb_eval  exp="f.empathy+=1"  name="empathy"  cmd="+="  op="t"  val="1"  val_2="undefined"  ]
-[chara_mod  name="ノダ"  time="600"  cross="true"  storage="chara/9/noda-4.png"  ]
+[chara_mod  name="ノダ"  time="200"  cross="true"  storage="chara/9/noda-4.png"  ]
 [heart_close_notice]
 
 [name_noda]
@@ -138,7 +138,7 @@
 お酒や、都合が良い思想に逃げているだけでは？[p]
 [_tb_end_text]
 
-[chara_mod  name="ノダ"  time="600"  cross="true"  storage="chara/9/noda-6.png"  ]
+[chara_mod  name="ノダ"  time="200"  cross="true"  storage="chara/9/noda-6.png"  ]
 [heart_close_notice]
 
 [tb_eval  exp="f.noda_heart=0"  name="noda_heart"  cmd="="  op="t"  val="0"  val_2="undefined"  ]
@@ -167,7 +167,7 @@
 様々な勉強をしてきたようですね。[r]何か答えは見つかったんですか？[p]
 [_tb_end_text]
 
-[chara_mod  name="ノダ"  time="600"  cross="true"  storage="chara/9/noda-4.png"  ]
+[chara_mod  name="ノダ"  time="200"  cross="true"  storage="chara/9/noda-4.png"  ]
 [name_noda]
 
 [tb_start_text mode=1 ]
@@ -185,7 +185,7 @@
 あなたには、次のステップが必要なんだと思います。[p]
 [_tb_end_text]
 
-[chara_mod  name="ノダ"  time="600"  cross="true"  storage="chara/9/noda-4.png"  ]
+[chara_mod  name="ノダ"  time="200"  cross="true"  storage="chara/9/noda-4.png"  ]
 [heart_open_notice]
 
 [tb_eval  exp="f.knowledge+=1"  name="knowledge"  cmd="+="  op="t"  val="1"  val_2="undefined"  ]
@@ -225,7 +225,7 @@
 
 [tb_eval  exp="f.noda_heart+=5"  name="noda_heart"  cmd="+="  op="t"  val="5"  val_2="undefined"  ]
 [tb_eval  exp="f.empathy+=2"  name="empathy"  cmd="+="  op="t"  val="2"  val_2="undefined"  ]
-[chara_mod  name="ノダ"  time="600"  cross="true"  storage="chara/9/noda-7.png"  ]
+[chara_mod  name="ノダ"  time="200"  cross="true"  storage="chara/9/noda-7.png"  ]
 [name_noda]
 
 [tb_start_text mode=1 ]
@@ -244,7 +244,7 @@
 痛みから解放される方法を知っています。[p]
 [_tb_end_text]
 
-[chara_mod  name="ノダ"  time="600"  cross="true"  storage="chara/9/noda-4.png"  ]
+[chara_mod  name="ノダ"  time="200"  cross="true"  storage="chara/9/noda-4.png"  ]
 [name_noda]
 
 [tb_start_text mode=1 ]
@@ -263,7 +263,7 @@
 [_tb_end_text]
 
 [tb_eval  exp="f.faith+=3"  name="faith"  cmd="+="  op="t"  val="3"  val_2="undefined"  ]
-[chara_mod  name="ノダ"  time="600"  cross="true"  storage="chara/9/noda-4.png"  ]
+[chara_mod  name="ノダ"  time="200"  cross="true"  storage="chara/9/noda-4.png"  ]
 [name_noda]
 
 [tb_start_text mode=1 ]
@@ -371,7 +371,7 @@
 そしてその祈りの中で、ノダが静かに喋り始めた。[p]
 [_tb_end_text]
 
-[chara_mod  name="ノダ"  time="600"  cross="true"  storage="chara/9/noda-8.png"  ]
+[chara_mod  name="ノダ"  time="200"  cross="true"  storage="chara/9/noda-8.png"  ]
 [name_noda]
 
 [tb_start_text mode=1 ]

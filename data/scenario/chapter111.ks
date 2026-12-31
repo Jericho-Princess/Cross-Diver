@@ -3,10 +3,10 @@
 [call  storage="system/_chapter_init.ks"  target=""  ]
 [place_title text="＜祈りの丘＞公園"]
 
-[playbgm  volume="45"  time="2000"  loop="true"  storage="終焉の音.mp3"  fadein="true"  ]
+[playbgm  volume="45"  time="2000"  loop="true"  storage="Sound-of-Doom.mp3"  fadein="true"  ]
 [place_bg storage="prayers-park.png"]
 
-[chara_show  name="コタニ"  time="1000"  wait="true"  storage="chara/3/コタニ⑤微笑.png"  width="609"  height="916"  left="131"  top="47"  reflect="false"  ]
+[chara_show  name="コタニ"  time="1000"  wait="true"  storage="chara/3/kotani-5.png"  width="609"  height="916"  left="135"  top="63"  reflect="false"  ]
 [name_kotani]
 
 [tb_start_text mode=1 ]
@@ -24,7 +24,7 @@
 
 [_tb_end_text]
 
-[chara_mod  name="コタニ"  time="600"  cross="true"  storage="chara/3/コタニ④驚き.png"  ]
+[chara_mod  name="コタニ"  time="200"  cross="true"  storage="chara/3/kotani-4.png"  ]
 [name_kotani]
 
 [tb_start_text mode=1 ]
@@ -40,7 +40,7 @@
 多分うまくいった…。[r]それでリナちゃんは？[p]
 [_tb_end_text]
 
-[chara_mod  name="コタニ"  time="600"  cross="true"  storage="chara/3/コタニ③爆笑.png"  ]
+[chara_mod  name="コタニ"  time="200"  cross="true"  storage="chara/3/kotani-3.png"  ]
 [name_kotani]
 
 [tb_start_text mode=1 ]
@@ -48,12 +48,12 @@
 霊的な戦いをしてるんだろうって、すぐわかったからさ、[r]それでずっとここで祈っててさ、そしたら、[p]
 [_tb_end_text]
 
-[chara_mod  name="コタニ"  time="600"  cross="true"  storage="chara/3/コタニ⑥饒舌.png"  ]
+[chara_mod  name="コタニ"  time="200"  cross="true"  storage="chara/3/kotani-6.png"  ]
 [tb_start_text mode=1 ]
 あ、ちょっと待って！？あっ、リナちゃん起きた！？[r]大丈夫！？生きてる！？[r]何見たの！？教えてよ！？神様見た！？[p]
 [_tb_end_text]
 
-[chara_show  name="リナ"  time="1000"  wait="true"  storage="chara/4/解放リナ①通常.png"  width="473"  height="713"  left="609"  top="154"  reflect="false"  ]
+[chara_show  name="リナ"  time="1000"  wait="true"  storage="chara/4/rina-8.png"  width="473"  height="713"  left="609"  top="154"  reflect="false"  ]
 [name_rina]
 
 [tb_start_text mode=1 ]
@@ -82,7 +82,7 @@
 
 [_tb_end_text]
 
-[chara_mod  name="コタニ"  time="600"  cross="true"  storage="chara/3/コタニ⑤微笑.png"  ]
+[chara_mod  name="コタニ"  time="200"  cross="true"  storage="chara/3/kotani-5.png"  ]
 [name_kotani]
 
 [tb_start_text mode=1 ]
@@ -121,7 +121,7 @@
 わかった、俺はショッピングモールにまだ車を停めてある。[r]それでリナちゃんを家の近くまで送っていくよ。[p]
 [_tb_end_text]
 
-[chara_mod  name="コタニ"  time="600"  cross="true"  storage="chara/3/コタニ③爆笑.png"  ]
+[chara_mod  name="コタニ"  time="200"  cross="true"  storage="chara/3/kotani-3.png"  ]
 [name_kotani]
 
 [tb_start_text mode=1 ]
@@ -138,7 +138,7 @@
 [chara_hide  name="コタニ"  time="1000"  wait="false"  pos_mode="false"  ]
 [stopbgm  time="1000"  fadeout="true"  ]
 [chara_hide  name="リナ"  time="1000"  wait="true"  pos_mode="false"  ]
-[playse  volume="45"  time="2000"  buf="0"  storage="街の道路.mp3"  loop="true"  fadein="true"  ]
+[playse  volume="45"  time="2000"  buf="0"  storage="street-traffic.mp3"  loop="true"  fadein="true"  ]
 [place_title text="帰路"]
 
 [playbgm  volume="80"  time="500"  loop="true"  storage="morning-due.mp3"  fadein="true"  ]
@@ -311,18 +311,32 @@
 …ありがと。[p]
 [_tb_end_text]
 
-[wait  time="1500"  ]
-[bg  time="4000"  method="fadeIn"  storage="black-screen.png"  ]
-[font  size="35"  color="0xffffff"  ]
+[tb_hide_message_window  ]
+[wait  time="3000"  ]
 [name_clear]
 
-[tb_start_text mode=1 ]
-チャプター１　「Calling Me」　END[p]
-[_tb_end_text]
+[chara_hide_all  time="500"  ]
+[skipstop]
 
-[wait  time="2000"  ]
-[resetfont  ]
-[tb_hide_message_window  ]
+[autostop]
+
+[bg  storage="chapter-title.png"  time="1250"  method="crossfade"  wait="true"  ]
+[layopt layer="0" page="fore" visible="true"]
+
+[ptext layer="0" page="fore" name="chapter_title_number" x="0" y="218" width="1280px" align="center" size="60" face="'Times New Roman',serif" color="0xffffff" text="Chapter 1" time="1050"]
+
+[ptext layer="0" page="fore" name="chapter_title_name" x="0" y="320" width="1280px" align="center" size="110" face="Georgia,'Times New Roman',serif" color="0xffffff" text="Calling Me" time="1400"]
+
+[ptext layer="0" page="fore" name="chapter_title_end" x="0" y="485" width="1280px" align="center" size="60" face="'Times New Roman',serif" color="0xffffff" text="END" time="1400"]
+
+[l  ]
+[free layer="0" page="fore" name="chapter_title_number" time="1500" wait="false"]
+
+[free layer="0" page="fore" name="chapter_title_name" time="1500" wait="false"]
+
+[free layer="0" page="fore" name="chapter_title_end" time="1500" wait="false"]
+
+[bg  storage="black-screen.png"  time="1500"  method="crossfade"  wait="true"  ]
 *ask_continue
 
 [glink  color="black"  storage="chapter111.ks"  size="30"  text="Chapter&nbsp;２&nbsp;に進む"  x="475"  y="250"  width=""  height=""  _clickable_img=""  target="*Go_Chapter2"  autopos="false"  ]
@@ -330,12 +344,12 @@
 [s  ]
 *Go_Chapter2
 
-[playse  volume="100"  time="1000"  buf="0"  storage="決定ボタン.mp3"  ]
+[playse  volume="100"  time="1000"  buf="0"  storage="button-confirm.mp3"  ]
 [stopbgm  time="1000"  fadeout="true"  ]
 [jump  storage="chapter201.ks"  target=""  ]
 *Go_Title
 
-[playse  volume="100"  time="1000"  buf="0"  storage="決定ボタン.mp3"  ]
+[playse  volume="100"  time="1000"  buf="0"  storage="button-confirm.mp3"  ]
 [tb_show_message_window  ]
 [name_clear]
 
@@ -353,10 +367,10 @@
 [s  ]
 *go_title-cancel
 
-[playse  volume="100"  time="1000"  buf="0"  storage="決定ボタン.mp3"  ]
+[playse  volume="100"  time="1000"  buf="0"  storage="button-confirm.mp3"  ]
 [jump  storage="chapter111.ks"  target="*ask_continue"  ]
 *go_title-yes
 
-[playse  volume="100"  time="1000"  buf="0"  storage="決定ボタン.mp3"  ]
+[playse  volume="100"  time="1000"  buf="0"  storage="button-confirm.mp3"  ]
 [stopbgm  time="1000"  fadeout="true"  ]
 [jump  storage="title_screen.ks"  target="*start"  ]

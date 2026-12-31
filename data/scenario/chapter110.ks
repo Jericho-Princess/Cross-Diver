@@ -7,7 +7,7 @@
 
 [eval exp="f.gameover_retry_id = 110"]
 
-[playse  volume="50"  time="2500"  buf="1"  storage="水ぶくぶく.mp3"  loop="true"  fadein="true"  ]
+[playse  volume="50"  time="2500"  buf="1"  storage="water-bubbles.mp3"  loop="true"  fadein="true"  ]
 [hide_dive_gauge]
 
 [place_title text="水槽部屋"]
@@ -16,7 +16,7 @@
 
 [eval exp="f.mental_warning_done = 0"]
 
-[playse  volume="15"  time="500"  buf="0"  storage="呼吸音.mp3"  loop="true"  ]
+[playse  volume="15"  time="500"  buf="0"  storage="breathing.mp3"  loop="true"  ]
 [show_dive_gauge]
 
 [name_clear]
@@ -47,8 +47,8 @@
 [mental_damage value="7"]
 
 [bg  time="1000"  method="crossfade"  storage="rina-home_aquarium2.png"  ]
-[chara_show  name="魚の悪霊"  time="1000"  wait="true"  storage="chara/5/魚の悪霊①.png"  width="552"  height="830"  left="367"  top="-155"  reflect="false"  ]
-[playbgm  volume="70"  time="0"  loop="true"  storage="蠢く.mp3"  ]
+[chara_show  name="魚の悪霊"  time="1000"  wait="true"  storage="chara/5/fish-normal.png"  width="552"  height="830"  left="367"  top="-155"  reflect="false"  ]
+[playbgm  volume="70"  time="0"  loop="true"  storage="Writhe.mp3"  ]
 [name_clear]
 
 [tb_start_text mode=1 ]
@@ -377,7 +377,7 @@
 霊的な戦いにおいては、神の言葉こそが悪霊に対する最強の武器になります。[r]相手の言葉に対して神の真理に近い回答で反撃してください。[p]
 また、あなたの＜知性＞の数値次第では危険な選択肢が青く見えることもあります。[r]青い選択肢はなるべく選ばないようにしましょう。[p]
 戦闘時、各ターンには時間制限が存在します。[r]画面上部の赤いバーが残り時間を表し、残り時間が０になればダメージが発生します。[p]
-また戦闘時もダイブ使用中であり＜精神＞は常に消耗します。[r]あなたの＜精神＞が０にならないように気を付けてください。[p]
+また戦闘時もダイブ使用中であり、＜精神＞は常に消耗します。[r]あなたの＜精神＞が０にならないように気を付けてください。[p]
 [_tb_end_text]
 
 [jump  storage="chapter110.ks"  target="*battlebegin"  ]
@@ -499,8 +499,8 @@
 
 [eval exp="f.demon_fish = Math.max(0, f.demon_fish - 30)"]
 
-[playse  volume="100"  time="1000"  buf="3"  storage="雷魔法.mp3"  ]
-[chara_mod  name="魚の悪霊"  time="300"  cross="true"  storage="chara/5/魚の悪霊②.png"  ]
+[playse  volume="100"  time="1000"  buf="3"  storage="thunder-magic.mp3"  ]
+[chara_mod  name="魚の悪霊"  time="300"  cross="true"  storage="chara/5/fish-rage.png"  ]
 [name_dfish]
 
 [tb_start_text mode=1 ]
@@ -513,7 +513,7 @@
 悪霊の力が大きく弱まった。[p]
 [_tb_end_text]
 
-[chara_mod  name="魚の悪霊"  time="600"  cross="true"  storage="chara/5/魚の悪霊①.png"  ]
+[chara_mod  name="魚の悪霊"  time="200"  cross="true"  storage="chara/5/fish-normal.png"  ]
 [jump  storage="chapter110.ks"  target="*tenuma_check_after_logos1"  ]
 *logos1_b
 
@@ -676,8 +676,8 @@
 
 [eval exp="f.demon_fish = Math.max(0, f.demon_fish - 30)"]
 
-[playse  volume="100"  time="1000"  buf="3"  storage="雷魔法.mp3"  ]
-[chara_mod  name="魚の悪霊"  time="300"  cross="true"  storage="chara/5/魚の悪霊②.png"  ]
+[playse  volume="100"  time="1000"  buf="3"  storage="thunder-magic.mp3"  ]
+[chara_mod  name="魚の悪霊"  time="300"  cross="true"  storage="chara/5/fish-rage.png"  ]
 [name_dfish]
 
 [tb_start_text mode=1 ]
@@ -690,7 +690,7 @@
 悪霊の力が大きく弱まった。[p]
 [_tb_end_text]
 
-[chara_mod  name="魚の悪霊"  time="600"  cross="true"  storage="chara/5/魚の悪霊①.png"  ]
+[chara_mod  name="魚の悪霊"  time="200"  cross="true"  storage="chara/5/fish-normal.png"  ]
 [jump  storage="chapter110.ks"  target="*tenuma_check_after_logos2"  ]
 *logos2_timeout
 
@@ -778,8 +778,8 @@
 
 [eval exp="f.demon_fish = Math.max(0, f.demon_fish - 15)"]
 
-[playse  volume="100"  time="1000"  buf="3"  storage="雷魔法.mp3"  ]
-[chara_mod  name="魚の悪霊"  time="300"  cross="true"  storage="chara/5/魚の悪霊②.png"  ]
+[playse  volume="100"  time="1000"  buf="3"  storage="thunder-magic.mp3"  ]
+[chara_mod  name="魚の悪霊"  time="300"  cross="true"  storage="chara/5/fish-rage.png"  ]
 [name_dfish]
 
 [tb_start_text mode=1 ]
@@ -792,7 +792,7 @@
 悪霊の力が大きく弱まった。[p]
 [_tb_end_text]
 
-[chara_mod  name="魚の悪霊"  time="600"  cross="true"  storage="chara/5/魚の悪霊①.png"  ]
+[chara_mod  name="魚の悪霊"  time="200"  cross="true"  storage="chara/5/fish-normal.png"  ]
 [jump  storage="chapter110.ks"  target="*tenuma_check_after_logos3"  ]
 *logos3_c
 
@@ -892,8 +892,8 @@
 
 [eval exp="f.demon_fish = Math.max(0, f.demon_fish - 30)"]
 
-[playse  volume="100"  time="1000"  buf="3"  storage="雷魔法.mp3"  ]
-[chara_mod  name="魚の悪霊"  time="300"  cross="true"  storage="chara/5/魚の悪霊②.png"  ]
+[playse  volume="100"  time="1000"  buf="3"  storage="thunder-magic.mp3"  ]
+[chara_mod  name="魚の悪霊"  time="300"  cross="true"  storage="chara/5/fish-rage.png"  ]
 [name_dfish]
 
 [tb_start_text mode=1 ]
@@ -906,7 +906,7 @@
 悪霊の力が大きく弱まった。[p]
 [_tb_end_text]
 
-[chara_mod  name="魚の悪霊"  time="600"  cross="true"  storage="chara/5/魚の悪霊①.png"  ]
+[chara_mod  name="魚の悪霊"  time="200"  cross="true"  storage="chara/5/fish-normal.png"  ]
 [jump  storage="chapter110.ks"  target="*tenuma_check_after_logos4"  ]
 *logos4_b
 
@@ -971,7 +971,7 @@
 *logos5
 
 [cm  ]
-[chara_mod  name="魚の悪霊"  time="300"  cross="true"  storage="chara/5/魚の悪霊②.png"  ]
+[chara_mod  name="魚の悪霊"  time="300"  cross="true"  storage="chara/5/fish-rage.png"  ]
 [eval exp="f.tenuma_turn = 5"]
 
 [name_dfish]
@@ -989,7 +989,7 @@
 
 [glink  color="black"  storage="chapter110.ks"  size="25"  text="お前は偽物だ"  target="*logos5_a"  autopos="true"  ]
 [glink  color="black"  storage="chapter110.ks"  size="25"  text="イエスの御名によって出ていけ"  target="*logos5_b"  autopos="true"  ]
-[glink  color="black"  storage="chapter110.ks"  size="25"  text="リナは神の子供だ"  target="*logos5_c"  autopos="true"  ]
+[glink  color="black"  storage="chapter110.ks"  size="25"  text="リナは神に愛されている"  target="*logos5_c"  autopos="true"  ]
 [s  ]
 *logos5_a
 
@@ -1003,7 +1003,7 @@
 イエスキリストの御名により命じる。[r]出ていけ！！[p]
 [_tb_end_text]
 
-[playse  volume="100"  time="1000"  buf="3"  storage="雷魔法.mp3"  ]
+[playse  volume="100"  time="1000"  buf="3"  storage="thunder-magic.mp3"  ]
 [eval exp="f.demon_fish = Math.max(0, f.demon_fish - 100)"]
 
 [jump  storage="chapter110.ks"  target="*tenuma_check_after_logos5"  ]
@@ -1019,7 +1019,7 @@
 イエスキリストの御名により命じる。[r]出ていけ！！[p]
 [_tb_end_text]
 
-[playse  volume="100"  time="1000"  buf="3"  storage="雷魔法.mp3"  ]
+[playse  volume="100"  time="1000"  buf="3"  storage="thunder-magic.mp3"  ]
 [eval exp="f.demon_fish = Math.max(0, f.demon_fish - 100)"]
 
 [jump  storage="chapter110.ks"  target="*tenuma_check_after_logos5"  ]
@@ -1031,11 +1031,11 @@
 [name_you]
 
 [tb_start_text mode=1 ]
-彼女を創ったのは神様だ。彼女は神の子だ。お前には一切関係ない。[p]
+彼女を創ったのは神様だ。彼女は神に愛されている。お前には一切関係ない。[p]
 イエスキリストの御名により命じる。[r]出ていけ！！[p]
 [_tb_end_text]
 
-[playse  volume="100"  time="1000"  buf="3"  storage="雷魔法.mp3"  ]
+[playse  volume="100"  time="1000"  buf="3"  storage="thunder-magic.mp3"  ]
 [eval exp="f.demon_fish = Math.max(0, f.demon_fish - 100)"]
 
 [jump  storage="chapter110.ks"  target="*tenuma_check_after_logos5"  ]
@@ -1090,8 +1090,8 @@ window.tenumaBattleLocked = true;
 
 [stopse  time="1000"  buf="1"  fadeout="true"  ]
 [stopbgm  time="1000"  ]
-[playse  volume="100"  time="1000"  buf="3"  storage="雷魔法.mp3"  ]
-[chara_mod  name="魚の悪霊"  time="2000"  cross="true"  storage="chara/5/魚の悪霊③.png"  ]
+[playse  volume="100"  time="1000"  buf="3"  storage="thunder-magic.mp3"  ]
+[chara_mod  name="魚の悪霊"  time="2000"  cross="true"  storage="chara/5/fish-defeated.png"  ]
 [name_dfish]
 
 [tb_start_text mode=1 ]
@@ -1106,8 +1106,8 @@ window.tenumaBattleLocked = true;
 魚の悪霊は塵になって消えていく。[p]
 [_tb_end_text]
 
-[playse  volume="100"  time="500"  buf="3"  storage="風が吹く.mp3"  fadein="true"  ]
-[playse  volume="100"  time="0"  buf="4"  storage="鉄の扉を開ける.mp3"  fadein="true"  ]
+[playse  volume="100"  time="500"  buf="3"  storage="wind-blowing.mp3"  fadein="true"  ]
+[playse  volume="100"  time="0"  buf="4"  storage="iron-door-open.mp3"  fadein="true"  ]
 [name_clear]
 
 [tb_start_text mode=1 ]
@@ -1128,7 +1128,7 @@ window.tenumaBattleLocked = true;
 …彼女の所に戻ろう。[p]
 [_tb_end_text]
 
-[playse  volume="100"  time="0"  buf="4"  storage="玄関ドアを開ける.mp3"  fadein="true"  ]
+[playse  volume="100"  time="0"  buf="4"  storage="front-door-open.mp3"  fadein="true"  ]
 [stopse  time="2000"  buf="3"  fadeout="true"  ]
 [wait  time="1500"  ]
 [bg  time="4000"  method="crossfade"  storage="rina-home_garage2.png"  ]

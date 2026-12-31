@@ -3,8 +3,8 @@
 [call  storage="system/_chapter_init.ks"  target=""  ]
 [bg  time="1000"  method="crossfade"  storage="black-screen.png"  ]
 [wait  time="3000"  ]
-[playbgm  volume="70"  time="1000"  loop="true"  storage="軋み.mp3"  fadein="true"  ]
-[playse  volume="15"  time="2000"  buf="0"  storage="呼吸音.mp3"  loop="true"  fadein="true"  ]
+[playbgm  volume="70"  time="1000"  loop="true"  storage="Creak.mp3"  fadein="true"  ]
+[playse  volume="15"  time="2000"  buf="0"  storage="breathing.mp3"  loop="true"  fadein="true"  ]
 [place_bg storage="black-screen.png"]
 
 [name_you]
@@ -111,7 +111,7 @@
 [jump  storage="chapter105.ks"  target="*goout"  ]
 *goout
 
-[playse  volume="100"  time="1000"  buf="0"  storage="チャイム.mp3"  ]
+[playse  volume="100"  time="1000"  buf="0"  storage="chime.mp3"  ]
 [wait  time="2500"  ]
 [tb_show_message_window  ]
 [name_you]

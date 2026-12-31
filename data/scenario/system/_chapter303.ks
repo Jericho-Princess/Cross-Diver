@@ -1,0 +1,6 @@
+[preload  storage="./data/fgimage/chara/13/chifuyu-4.png"  ]
+[preload  storage="./data/fgimage/default/item-frame.png"  ]
+[preload  storage="./data/fgimage/default/phone1-1.png"  ]
+[preload  storage="./data/fgimage/chara/13/chifuyu-1.png"  ]
+[preload  storage="./data/fgimage/chara/13/chifuyu-2.png"  ]
+[return]

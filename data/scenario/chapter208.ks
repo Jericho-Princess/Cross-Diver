@@ -40,7 +40,7 @@
 
 *dive_door_b
 
-[playse  volume="15"  time="1000"  buf="0"  storage="呼吸音.mp3"  loop="true"  fadein="true"  ]
+[playse  volume="15"  time="1000"  buf="0"  storage="breathing.mp3"  loop="true"  fadein="true"  ]
 [place_title text=""]
 
 [place_bg storage="dive-door_damaged.png"]
@@ -66,11 +66,11 @@
 
 [mental_damage value="15"]
 
-[playse  volume="100"  time="0"  buf="2"  storage="鉄の扉を開ける.mp3"  ]
+[playse  volume="100"  time="0"  buf="2"  storage="iron-door-open.mp3"  ]
 [jump  storage="chapter208.ks"  target="*hospital_start"  ]
 *dive_door_a
 
-[playse  volume="15"  time="1000"  buf="0"  storage="呼吸音.mp3"  loop="true"  fadein="true"  ]
+[playse  volume="15"  time="1000"  buf="0"  storage="breathing.mp3"  loop="true"  fadein="true"  ]
 [place_title text=""]
 
 [place_bg storage="dive-door.png"]
@@ -93,7 +93,7 @@
 [s  ]
 *dive_safe
 
-[playse  volume="100"  time="0"  buf="2"  storage="鉄の扉を開ける.mp3"  ]
+[playse  volume="100"  time="0"  buf="2"  storage="iron-door-open.mp3"  ]
 [jump  storage="chapter208.ks"  target="*hospital_start"  ]
 *hospital_start
 
@@ -101,7 +101,7 @@
 
 [place_title text="＜ノダ＞心の世界"]
 
-[playbgm  volume="80"  time="1000"  loop="true"  storage="軋み.mp3"  ]
+[playbgm  volume="80"  time="1000"  loop="true"  storage="Creak.mp3"  ]
 [place_bg storage="noda-hospital_entrance.png"]
 
 [show_dive_gauge]
@@ -134,7 +134,11 @@
 それは「展示スペース」であった。そこにはまず写真が展示されていた。[p]
 [_tb_end_text]
 
-[tb_image_show  time="1000"  storage="default/noda-daughter.png"  width="536"  height="402"  x="391"  y="118"  _clickable_img=""  name="img_57"  ]
+[tb_hide_message_window  ]
+[tb_image_show  time="0"  storage="default/item-frame-wide.png"  width="1090"  height="614"  x="101"  y="34"  _clickable_img=""  name="img_62"  ]
+[tb_image_show  time="1000"  storage="default/noda-daughter.png"  width="589"  height="441"  x="346"  y="137"  _clickable_img=""  name="img_63"  ]
+[wait  time="3000"  ]
+[tb_show_message_window  ]
 [name_clear]
 
 [tb_start_text mode=1 ]
@@ -155,7 +159,11 @@
 展示は写真だけではない。別の物もある。[p]
 [_tb_end_text]
 
-[tb_image_show  time="1000"  storage="default/exhibit1.png"  width="604"  height="604"  x="367"  y="39"  _clickable_img=""  name="img_65"  ]
+[tb_hide_message_window  ]
+[tb_image_show  time="0"  storage="default/item-frame-wide.png"  width="1090"  height="614"  x="101"  y="34"  _clickable_img="noda-hospital_lobby.png"  name="img_74"  ]
+[tb_image_show  time="1000"  storage="default/exhibit1.png"  width="444"  height="444"  x="424"  y="133"  _clickable_img=""  name="img_75"  ]
+[wait  time="3000"  ]
+[tb_show_message_window  ]
 [name_clear]
 
 [tb_start_text mode=1 ]
@@ -271,7 +279,7 @@
 
 [mental_damage value="2"]
 
-[playse  volume="100"  time="0"  buf="0"  storage="玄関ドアを開ける.mp3"  fadein="false"  ]
+[playse  volume="100"  time="0"  buf="0"  storage="front-door-open.mp3"  fadein="false"  ]
 [hide_dive_gauge]
 
 [place_title text="ノダの心の世界/n２Ｆ　２１３号室"]
@@ -300,7 +308,11 @@
 １つはノダと、その家族写真であった。[p]
 [_tb_end_text]
 
-[tb_image_show  time="1000"  storage="default/noda-family1.png"  width="564"  height="423"  x="366"  y="88"  _clickable_img=""  name="img_115"  ]
+[tb_hide_message_window  ]
+[tb_image_show  time="0"  storage="default/item-frame-wide.png"  width="1090"  height="614"  x="101"  y="34"  _clickable_img="noda-hospital_lobby.png"  name="img_132"  ]
+[tb_image_show  time="1000"  storage="default/noda-family1.png"  width="591"  height="443"  x="346"  y="139"  _clickable_img=""  name="img_133"  ]
+[wait  time="1000"  ]
+[tb_show_message_window  ]
 [name_you]
 
 [tb_start_text mode=1 ]
@@ -316,7 +328,11 @@
 そして、気になったのはもう１つの写真だ。[p]
 [_tb_end_text]
 
-[tb_image_show  time="1000"  storage="default/noda-family2.png"  width="563"  height="422"  x="369"  y="93"  _clickable_img=""  name="img_121"  ]
+[tb_hide_message_window  ]
+[tb_image_show  time="0"  storage="default/item-frame-wide.png"  width="1090"  height="614"  x="101"  y="34"  _clickable_img="noda-hospital_lobby.png"  name="img_142"  ]
+[tb_image_show  time="1000"  storage="default/noda-family2.png"  width="590"  height="442"  x="339"  y="139"  _clickable_img=""  name="img_121"  ]
+[wait  time="3000"  ]
+[tb_show_message_window  ]
 [tb_start_text mode=1 ]
 これもノダが写っている家族写真のようだ。[p]
 その写真にはノダと女性、そして高校生ぐらいの女性が写っていた。[p]
@@ -433,7 +449,7 @@
 
 [mental_damage value="4"]
 
-[playse  volume="100"  time="1000"  buf="1"  storage="鉄の扉を開ける.mp3"  ]
+[playse  volume="100"  time="1000"  buf="1"  storage="iron-door-open.mp3"  ]
 [hide_dive_gauge]
 
 [place_title text="ノダの心の世界/n地下　霊安室"]
@@ -761,5 +777,5 @@
 [mental_damage value="3"]
 
 [stopbgm  time="1000"  ]
-[playse  volume="100"  time="1000"  buf="1"  storage="鉄の扉を開ける.mp3"  ]
+[playse  volume="100"  time="1000"  buf="1"  storage="iron-door-open.mp3"  ]
 [jump  storage="chapter209.ks"  target=""  ]

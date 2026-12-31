@@ -3,7 +3,7 @@
 [call  storage="system/_chapter_init.ks"  target=""  ]
 [new_game_init]
 
-[playse  volume="120"  time="1000"  buf="0"  storage="革靴で歩く.mp3"  fadein="false"  html5="false"  ]
+[playse  volume="120"  time="1000"  buf="0"  storage="leather-shoe-footsteps.mp3"  fadein="false"  html5="false"  ]
 [wait  time="2000"  ]
 [stopse  time="5000"  buf="0"  fadeout="true"  ]
 [bg  time="5000"  method="crossfade"  storage="council_gate.png"  ]
@@ -11,10 +11,10 @@
 [s  ]
 *openthedoor
 
-[playse  volume="100"  time="1000"  buf="0"  storage="鉄の扉を開ける.mp3"  ]
+[playse  volume="100"  time="1000"  buf="0"  storage="iron-door-open.mp3"  ]
 [place_title text="世界福音最高議会"]
 
-[playbgm  volume="90"  time="1000"  loop="true"  storage="魔力に満ちた部屋.mp3"  fadein="true"  ]
+[playbgm  volume="90"  time="1000"  loop="true"  storage="The-Arcane-Room.mp3"  fadein="true"  ]
 [place_bg storage="council.png"]
 
 [name_council]
@@ -58,7 +58,7 @@
 
 [tb_image_hide  time="500"  ]
 [tb_hide_message_window  ]
-[playse  volume="100"  time="1000"  buf="0"  storage="鉄の扉を開ける.mp3"  ]
+[playse  volume="100"  time="1000"  buf="0"  storage="iron-door-open.mp3"  ]
 [place_bg storage="council_entrance.png"]
 
 [name_system]
@@ -174,7 +174,7 @@
 ゲートの前に誰かが立っている。[r]多分、あれが[font color=#FFF100] ＜トゥアン＞ [resetfont]さんだ。[p]
 [_tb_end_text]
 
-[chara_show  name="トゥアン"  time="1000"  wait="true"  storage="chara/2/トゥアン①.png"  width="581"  height="874"  left="355"  top="142"  reflect="false"  ]
+[chara_show  name="トゥアン"  time="1000"  wait="true"  storage="chara/2/Tuan-1.png"  width="581"  height="874"  left="355"  top="142"  reflect="false"  ]
 [name_you]
 
 [tb_start_text mode=1 ]
@@ -522,7 +522,7 @@
 それじゃあ行ってくる。[r]あの街、[font color=#FFF100] ＜聖見＞（ヒジリミ）[resetfont]へ。[p]
 [_tb_end_text]
 
-[playse  volume="100"  time="0"  buf="0"  storage="鉄の扉を開ける.mp3"  ]
+[playse  volume="100"  time="0"  buf="0"  storage="iron-door-open.mp3"  ]
 [name_tuan]
 
 [tb_start_text mode=1 ]

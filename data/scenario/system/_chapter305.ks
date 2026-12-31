@@ -1,0 +1,7 @@
+[preload  storage="./data/bgimage/roots_3.png"  ]
+[preload  storage="./data/fgimage/default/item-frame.png"  ]
+[preload  storage="./data/fgimage/default/phone3.png"  ]
+[preload  storage="./data/fgimage/default/phone5.png"  ]
+[preload  storage="./data/bgimage/black-screen.png"  ]
+[preload  storage="./data/fgimage/default/phone4.png"  ]
+[return]

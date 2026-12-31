@@ -6,6 +6,9 @@
 
 [eval exp="f.status_open = 1"]
 
+; 開いた時の画面整理は従来どおり。復帰時はsleepgameの画面が戻る。
+[freeimage layer="1" page="fore"]
+
 [jump  storage="status.ks"  target="*status_wait"  ]
 *status_wait
 
@@ -17,19 +20,19 @@
 ;==================================================
 
 
-[freeimage layer="1" page="fore" name="status_click_blocker_left"]
-
-[freeimage layer="1" page="fore" name="status_exit_btn"]
-
-[freeimage layer="1" page="fore" name="status_frame"]
 
 
-; tb_image_show の自動名対策
 
 
-[freeimage layer="1" name="img_1"]
+; ステータス画面の要素だけを削除する
 
-[freeimage layer="1" name="img_11"]
+
+
+
+[iscript]
+TYRANO.kag.layer.getFreeLayer().find(".status_click_blocker_left, .status_exit_btn").remove();
+[endscript]
+[free layer="1" page="fore" name="status_frame"]
 
 [free layer="1" page="fore" name="status_title"]
 
@@ -53,14 +56,14 @@
 ;==================================================
 
 
-[button  layer="1"  page="fore"  name="img_22"  graphic="default/click_block.png"  x="0"  y="0"  width="873"  height="720"  target="*status_wait"  storage="status.ks"  ]
+[button  layer="1"  page="fore"  name="status_click_blocker_left"  graphic="default/click_block.png"  x="0"  y="0"  width="873"  height="720"  target="*status_wait"  storage="status.ks"  ]
 
 ;==================================================
 ; 2. その上にステータス枠を表示
 ;==================================================
 
 
-[tb_image_show  time="0"  storage="default/status_frame.png"  width="433"  height="577"  x="897"  y="-60"  _clickable_img=""  ]
+[image layer="1" page="fore" visible="true" time="0" storage="default/status_frame.png" width="433" height="577" x="897" y="-60" name="status_frame"]
 [ptext layer="1" page="fore" x="1030" y="85" size="32" color="white" text="ステータス" name="status_title"]
 
 [ptext layer="1" page="fore" x="1050" y="150" size="26" color="white" text="&'精神：' + f.mental" name="status_01"]
@@ -89,19 +92,19 @@
 
 [eval exp="f.status_open = 0"]
 
-[freeimage layer="1" page="fore" name="status_click_blocker_left"]
-
-[freeimage layer="1" page="fore" name="status_exit_btn"]
-
-[freeimage layer="1" page="fore" name="status_frame"]
 
 
-; tb_image_show の自動名対策
 
 
-[freeimage layer="1" name="img_1"]
+; ステータス画面の要素だけを削除する
 
-[freeimage layer="1" name="img_11"]
+
+
+
+[iscript]
+TYRANO.kag.layer.getFreeLayer().find(".status_click_blocker_left, .status_exit_btn").remove();
+[endscript]
+[free layer="1" page="fore" name="status_frame"]
 
 [free layer="1" page="fore" name="status_title"]
 
@@ -121,8 +124,7 @@
 
 [layopt layer="1" visible="false"]
 
-[logos_timer_resume]
-
+; タイマーはmake.ksで元画面の復元後に再開する。
 [awakegame]
 
 [s  ]

@@ -1,3 +1,3 @@
-[preload  storage="./data/fgimage/chara/3/コタニ③爆笑.png"  ]
-[preload  storage="./data/fgimage/chara/3/コタニ⑥饒舌.png"  ]
+[preload  storage="./data/fgimage/chara/3/kotani-3.png"  ]
+[preload  storage="./data/fgimage/chara/3/kotani-6.png"  ]
 [return]

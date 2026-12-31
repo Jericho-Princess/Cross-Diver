@@ -12,7 +12,7 @@
 
 [tb_hide_message_window  ]
 [stopbgm  time="1000"  fadeout="true"  ]
-[playbgm  volume="80"  time="1000"  loop="true"  storage="時の訪問者.mp3"  ]
+[playbgm  volume="80"  time="1000"  loop="true"  storage="Visitor-from-Time.mp3"  ]
 [bg  time="2000"  method="crossfade"  storage="black-screen.png"  ]
 [bg  time="3000"  method="crossfade"  storage="title.png"  ]
 [glink  color="black"  storage="scene1.ks"  size="30"  x="100"  y="600"  width="350"  height="30"  text="ゲームを始める"  _clickable_img=""  target="*start"  autopos="false"  ]
