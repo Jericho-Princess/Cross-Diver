@@ -273,7 +273,7 @@
 [name_you]
 
 [tb_start_text mode=1 ]
-素晴らしいパフォーマンスですけど、いつもお客さんはあれぐらいの人数ですか？[r]なんだか少ないような…。[p]
+素晴らしいパフォーマンスですけど、いつもお客さんはあれぐらいの人数ですか？[r]なんだか少ないような…[p]
 [_tb_end_text]
 
 [chara_mod  name="アオハル"  time="200"  cross="true"  storage="chara/14/aoharu-2.png"  ]
