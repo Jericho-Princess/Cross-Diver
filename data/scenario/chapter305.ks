@@ -76,9 +76,9 @@ var markup = [
 "  padding: 25px 54px 34px;",
 "}",
 "#chapter305-deep-sort [hidden] { display: none !important; }",
-"#chapter305-deep-sort .scroll-controls { flex: none; display: flex; align-items: center; gap: 14px; padding: 6px 18px; background: #edf0e5; border-top: 1px solid #9eafa3; }",
-"#chapter305-deep-sort .scroll-progress { flex: 1; min-width: 0; height: 10px; accent-color: #245545; }",
-"#chapter305-deep-sort .scroll-controls button { min-width: 124px; min-height: 48px; padding: 4px 15px; background: #245545; color: white; font-size: 20px; font-weight: bold; }",
+"#chapter305-deep-sort .scroll-controls { flex: none; display: flex; align-items: center; gap: 9px; padding: 4px 14px; background: #edf0e5; border-top: 1px solid #9eafa3; }",
+"#chapter305-deep-sort .scroll-progress { flex: 1; min-width: 0; height: 6px; accent-color: #245545; }",
+"#chapter305-deep-sort .scroll-controls button { min-width: 64px; min-height: 44px; padding: 2px 10px; background: #245545; color: white; font-size: 18px; font-weight: bold; }",
 "#chapter305-deep-sort .scroll-controls button:disabled { background: #dfe6de; color: #5c6a62; cursor: default; }",
 "#chapter305-deep-sort h1 { margin: 0 0 20px; font-size: 39px; line-height: 1.35; }",
 "#chapter305-deep-sort h2 { margin: 32px 0 8px; font-size: 27px; }",
@@ -453,6 +453,10 @@ history = page === "landing" ? ["home", "landing"] : ["home", "landing", "search
 layer.show();
 showPage(history[history.length - 1]);
 };
+// ティラノの全画面スクロール抑止を、記事の本文内だけに適用しない。
+scroll.addEventListener("touchmove", function (event) {
+event.stopPropagation();
+}, {passive: true});
 scroll.addEventListener("scroll", function () {
 checkArticleEnd();
 scheduleHint();
@@ -848,7 +852,7 @@ event.preventDefault();
 
 [tb_eval  exp="f.faith+=1"  name="faith"  cmd="+="  op="t"  val="1"  val_2="undefined"  ]
 [tb_start_text mode=1 ]
-＜導き＞か…。[p]
+＜導き＞か…[p]
 今はわからなくても、このこともやがて導きだったと感じる。[r]そんな日が来るのだろうか。[p]
 [_tb_end_text]
 
@@ -1396,6 +1400,7 @@ TYRANO.kag.ftag.startTag("jump", {storage: "chapter305.ks", target: "*Message"})
 [jump  storage="chapter305.ks"  target="*end"  ]
 *Sleep
 
+[tb_hide_message_window  ]
 [stopbgm  time="1500"  fadeout="true"  ]
 [bg  storage="black-screen.png"  time="1000"  method="crossfade"  wait="true"  ]
 *end
