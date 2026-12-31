@@ -205,7 +205,7 @@
 [tb_image_hide  time="500"  ]
 [tb_hide_message_window  ]
 [tb_image_show  time="1000"  storage="default/item-frame-wide.png"  width="1209"  height="680"  x="37"  y="18"  _clickable_img=""  name="img_94"  ]
-[tb_image_show  time="500"  storage="default/art-3.png"  width="713"  height="475"  x="272"  y="139"  _clickable_img="museum-2.png"  name="img_95"  ]
+[tb_image_show  time="500"  storage="default/art-3.png"  width="713"  height="475"  x="279"  y="139"  _clickable_img=""  name="img_95"  ]
 [wait  time="3000"  ]
 [tb_show_message_window  ]
 [name_clear]
