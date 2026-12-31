@@ -663,7 +663,7 @@ TYRANO.kag.layer.getFreeLayer().find(".ch311_locked")
 [_tb_end_text]
 
 [playse  volume="100"  time="1000"  buf="3"  storage="thunder-magic.mp3"  ]
-[tb_eval  exp="f.demon_cutter-=15"  name="demon_cutter"  cmd="-="  op="t"  val="15"  val_2="undefined"  ]
+[tb_eval  exp="f.demon_cutter-=20"  name="demon_cutter"  cmd="-="  op="t"  val="20"  val_2="undefined"  ]
 [name_scure]
 
 [tb_start_text mode=1 ]
