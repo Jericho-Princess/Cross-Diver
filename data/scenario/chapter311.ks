@@ -569,6 +569,7 @@ TYRANO.kag.layer.getFreeLayer().find(".ch311_locked")
 [_tb_end_text]
 
 [playse  volume="100"  time="1000"  buf="3"  storage="thunder-magic.mp3"  ]
+[quake  time="500"  count="3"  hmax="3"  wait="false"  vmax="1"  ]
 [tb_eval  exp="f.demon_cutter-=30"  name="demon_cutter"  cmd="-="  op="t"  val="30"  val_2="undefined"  ]
 [chara_mod  name="糸切の悪霊"  time="200"  cross="true"  storage="chara/15/scure-raged.png"  ]
 [name_scure]
@@ -612,9 +613,9 @@ TYRANO.kag.layer.getFreeLayer().find(".ch311_locked")
 [jump  storage="chapter311.ks"  target="*logos2"  ]
 *logos2
 
-[chara_mod  name="糸切の悪霊"  time="200"  cross="true"  storage="chara/15/scure-normal.png"  ]
-[mental_damage value="3"]
+[mental_damage value="2"]
 
+[chara_mod  name="糸切の悪霊"  time="200"  cross="true"  storage="chara/15/scure-normal.png"  ]
 [set_bad_choice_color]
 
 [name_scure]
@@ -710,6 +711,7 @@ TYRANO.kag.layer.getFreeLayer().find(".ch311_locked")
 
 [chara_mod  name="糸切の悪霊"  time="200"  cross="true"  storage="chara/15/scure-raged.png"  ]
 [playse  volume="100"  time="1000"  buf="3"  storage="thunder-magic.mp3"  ]
+[quake  time="500"  count="3"  hmax="3"  wait="false"  vmax="1"  ]
 [tb_eval  exp="f.demon_cutter-=30"  name="demon_cutter"  cmd="-="  op="t"  val="30"  val_2="undefined"  ]
 [name_scure]
 
@@ -725,6 +727,8 @@ TYRANO.kag.layer.getFreeLayer().find(".ch311_locked")
 
 [jump  storage="chapter311.ks"  target="*logos3"  ]
 *logos3
+
+[mental_damage value="1"]
 
 [chara_mod  name="糸切の悪霊"  time="200"  cross="true"  storage="chara/15/scure-raged.png"  ]
 [name_scure]
@@ -767,6 +771,7 @@ TYRANO.kag.layer.getFreeLayer().find(".ch311_locked")
 [_tb_end_text]
 
 [playse  volume="100"  time="1000"  buf="3"  storage="thunder-magic.mp3"  ]
+[quake  time="500"  count="3"  hmax="3"  wait="false"  vmax="1"  ]
 [tb_eval  exp="f.demon_cutter-=20"  name="demon_cutter"  cmd="-="  op="t"  val="20"  val_2="undefined"  ]
 [name_scure]
 
@@ -777,7 +782,7 @@ TYRANO.kag.layer.getFreeLayer().find(".ch311_locked")
 [name_system]
 
 [tb_start_text mode=1 ]
-悪霊の力が弱まった。[p]
+悪霊の力が大きく弱まった。[p]
 [_tb_end_text]
 
 [jump  storage="chapter311.ks"  target="*logos4"  ]
@@ -820,6 +825,8 @@ TYRANO.kag.layer.getFreeLayer().find(".ch311_locked")
 [jump  storage="chapter311.ks"  target="*logos4"  ]
 *logos4
 
+[mental_damage value="2"]
+
 [chara_mod  name="糸切の悪霊"  time="200"  cross="true"  storage="chara/15/scure-raged.png"  ]
 [name_scure]
 
@@ -861,6 +868,7 @@ TYRANO.kag.layer.getFreeLayer().find(".ch311_locked")
 [_tb_end_text]
 
 [playse  volume="100"  time="1000"  buf="3"  storage="thunder-magic.mp3"  ]
+[quake  time="500"  count="3"  hmax="3"  wait="false"  vmax="1"  ]
 [tb_eval  exp="f.demon_cutter-=20"  name="demon_cutter"  cmd="-="  op="t"  val="20"  val_2="undefined"  ]
 [name_scure]
 
@@ -887,6 +895,7 @@ TYRANO.kag.layer.getFreeLayer().find(".ch311_locked")
 [_tb_end_text]
 
 [playse  volume="100"  time="1000"  buf="3"  storage="thunder-magic.mp3"  ]
+[quake  time="500"  count="3"  hmax="3"  wait="false"  vmax="1"  ]
 [tb_eval  exp="f.demon_cutter-=50"  name="demon_cutter"  cmd="-="  op="t"  val="50"  val_2="undefined"  ]
 [name_scure]
 
@@ -984,8 +993,8 @@ TYRANO.kag.layer.getFreeLayer().find(".ch311_locked")
 [name_you]
 
 [tb_start_text mode=1 ]
-お前が触れてよいものは、ここには存在しない！！[p]
-お前との話はもう終わりだ！！イエスの御名によって命じる。ここから立ち去れ！！[p]
+お前が触れてよいものは、ここには存在しない！！[r]お前との話はもう終わりだ！！[p]
+イエスの御名によって命じる。ここから立ち去れ！！[p]
 [_tb_end_text]
 
 [playse  volume="100"  time="1000"  buf="3"  storage="thunder-magic.mp3"  ]
