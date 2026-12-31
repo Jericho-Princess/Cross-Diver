@@ -520,14 +520,7 @@ TYRANO.kag.layer.getFreeLayer().find(".ch311_locked")
 [wait  time="4000"  ]
 [logos_timer_start storage="chapter311.ks" target="*logos1_timeout" duration="30000"]
 
-[if exp="tf.bad_choice_color == 'blue'"]
-
-[glink  color="blue"  storage="chapter311.ks"  size="25"  text="信仰の盾があれば、悪霊の攻撃は防げる。"  target="*logos1_a"  autopos="true"  ]
-[else]
-
 [glink  color="black"  storage="chapter311.ks"  size="25"  text="信仰の盾があれば、悪霊の攻撃は防げる。"  target="*logos1_a"  autopos="true"  ]
-[endif]
-
 [glink  color="black"  storage="chapter311.ks"  size="25"  text="神は人の心を癒し、その傷を包む。"  target="*logos1_b"  autopos="true"  ]
 [glink  color="black"  storage="chapter311.ks"  size="25"  text="傷ついても、それで終わりではない。"  target="*logos1_c"  autopos="true"  ]
 [s  ]
@@ -748,14 +741,7 @@ TYRANO.kag.layer.getFreeLayer().find(".ch311_locked")
 [logos_timer_start storage="chapter311.ks" target="*logos3_timeout" duration="30000"]
 
 [glink  color="black"  storage="chapter311.ks"  size="25"  text="神ならば人の心を切らない。"  target="*logos3_a"  autopos="true"  ]
-[if exp="tf.bad_choice_color == 'blue'"]
-
-[glink  color="blue"  storage="chapter311.ks"  size="25"  text="悪魔では人を傷つけられない。"  target="*logos3_b"  autopos="true"  ]
-[else]
-
 [glink  color="black"  storage="chapter311.ks"  size="25"  text="悪魔では人を傷つけられない。"  target="*logos3_b"  autopos="true"  ]
-[endif]
-
 [glink  color="black"  storage="chapter311.ks"  size="25"  text="そもそも彼は弱者ではない。"  target="*logos3_c"  autopos="true"  ]
 [s  ]
 *logos3_timeout
@@ -852,14 +838,7 @@ TYRANO.kag.layer.getFreeLayer().find(".ch311_locked")
 
 [glink  color="black"  storage="chapter311.ks"  size="25"  text="お前が切り続けられるのも、いつか終わる。"  target="*logos4_a"  autopos="true"  ]
 [glink  color="black"  storage="chapter311.ks"  size="25"  text="神は世の終わりまで共にいる。"  target="*logos4_b"  autopos="true"  ]
-[if exp="tf.bad_choice_color == 'blue'"]
-
-[glink  color="blue"  storage="chapter311.ks"  size="25"  text="自分の苦しみは、自分で背負うしかない。"  target="*logos4_c"  autopos="true"  ]
-[else]
-
 [glink  color="black"  storage="chapter311.ks"  size="25"  text="自分の苦しみは、自分で背負うしかない。"  target="*logos4_c"  autopos="true"  ]
-[endif]
-
 [s  ]
 *logos4_timeout
 

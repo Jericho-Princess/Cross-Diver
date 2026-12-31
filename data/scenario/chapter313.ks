@@ -262,8 +262,6 @@
 *logos1
 
 [chara_mod  name="天を睨む悪霊"  time="200"  cross="true"  storage="chara/16/Nazulva-normal.png"  ]
-[set_bad_choice_color]
-
 [name_nazulva]
 
 [tb_start_text mode=4 ]
@@ -274,14 +272,7 @@
 [logos_timer_start storage="chapter313.ks" target="*logos1_timeout" duration="30000"]
 
 [glink  color="black"  storage="chapter313.ks"  size="25"  text="信じきれなくても、神に助けを求められる。"  target="*logos1_a"  autopos="true"  ]
-[if exp="tf.bad_choice_color == 'blue'"]
-
-[glink  color="blue"  storage="chapter313.ks"  size="25"  text="アオハルさんは良い人だ。神に愛される資格はある。"  target="*logos1_b"  autopos="true"  ]
-[else]
-
 [glink  color="black"  storage="chapter313.ks"  size="25"  text="アオハルさんは良い人だ。神に愛される資格はある。"  target="*logos1_b"  autopos="true"  ]
-[endif]
-
 [glink  color="black"  storage="chapter313.ks"  size="25"  text="自分達が罪人の時にキリストが死んで愛を示した。"  target="*logos1_c"  autopos="true"  ]
 [s  ]
 *logos1_timeout
@@ -486,8 +477,6 @@
 [chara_mod  name="天を睨む悪霊"  time="200"  cross="true"  storage="chara/16/Nazulva-normal.png"  ]
 [mental_damage value="2"]
 
-[set_bad_choice_color]
-
 [name_nazulva]
 
 [tb_start_text mode=4 ]
@@ -498,14 +487,7 @@
 [logos_timer_start storage="chapter313.ks" target="*logos3_timeout" duration="30000"]
 
 [glink  color="black"  storage="chapter313.ks"  size="25"  text="神は、外から見える姿だけで人を判断しない。"  target="*logos3_a"  autopos="true"  ]
-[if exp="tf.bad_choice_color == 'blue'"]
-
-[glink  color="blue"  storage="chapter313.ks"  size="25"  text="偽物ではなく、あれが本来の彼だ。"  target="*logos3_b"  autopos="true"  ]
-[else]
-
 [glink  color="black"  storage="chapter313.ks"  size="25"  text="偽物ではなく、あれが本来の彼だ。"  target="*logos3_b"  autopos="true"  ]
-[endif]
-
 [glink  color="black"  storage="chapter313.ks"  size="25"  text="弱い時にこそ、神の力は働く。"  target="*logos3_c"  autopos="true"  ]
 [s  ]
 *logos3_timeout
@@ -722,8 +704,6 @@
 [mental_damage value="3"]
 
 [chara_mod  name="天を睨む悪霊"  time="200"  cross="true"  storage="chara/16/Nazulva-raged.png"  ]
-[set_bad_choice_color]
-
 [name_nazulva]
 
 [tb_start_text mode=4 ]
@@ -735,14 +715,7 @@
 
 [glink  color="black"  storage="chapter313.ks"  size="25"  text="彼は弱さを憎んだわけじゃない。"  target="*logos5_a"  autopos="true"  ]
 [glink  color="black"  storage="chapter313.ks"  size="25"  text="イエス様が来たのは、世を救うためだ。"  target="*logos5_b"  autopos="true"  ]
-[if exp="tf.bad_choice_color == 'blue'"]
-
-[glink  color="blue"  storage="chapter313.ks"  size="25"  text="彼も神を知れば正しい人間になれる。"  target="*logos5_c"  autopos="true"  ]
-[else]
-
 [glink  color="black"  storage="chapter313.ks"  size="25"  text="彼も神を知れば正しい人間になれる。"  target="*logos5_c"  autopos="true"  ]
-[endif]
-
 [s  ]
 *logos5_timeout
 
