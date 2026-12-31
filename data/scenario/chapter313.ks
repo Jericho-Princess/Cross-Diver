@@ -338,6 +338,7 @@
 [_tb_end_text]
 
 [playse  volume="100"  time="1000"  buf="3"  storage="thunder-magic.mp3"  ]
+[quake  time="500"  count="3"  hmax="3"  wait="false"  vmax="1"  ]
 [chara_mod  name="天を睨む悪霊"  time="200"  cross="true"  storage="chara/16/Nazulva-raged.png"  ]
 [tb_eval  exp="f.demon_face-=30"  name="demon_face"  cmd="-="  op="t"  val="30"  val_2="undefined"  ]
 [name_nazulva]
@@ -457,6 +458,7 @@
 [_tb_end_text]
 
 [playse  volume="100"  time="1000"  buf="3"  storage="thunder-magic.mp3"  ]
+[quake  time="500"  count="3"  hmax="3"  wait="false"  vmax="1"  ]
 [chara_mod  name="天を睨む悪霊"  time="200"  cross="true"  storage="chara/16/Nazulva-raged.png"  ]
 [tb_eval  exp="f.demon_face-=30"  name="demon_face"  cmd="-="  op="t"  val="30"  val_2="undefined"  ]
 [name_nazulva]
@@ -516,6 +518,7 @@
 [_tb_end_text]
 
 [playse  volume="100"  time="1000"  buf="3"  storage="thunder-magic.mp3"  ]
+[quake  time="500"  count="3"  hmax="3"  wait="false"  vmax="1"  ]
 [chara_mod  name="天を睨む悪霊"  time="200"  cross="true"  storage="chara/16/Nazulva-raged.png"  ]
 [tb_eval  exp="f.demon_face-=20"  name="demon_face"  cmd="-="  op="t"  val="20"  val_2="undefined"  ]
 [name_nazulva]
@@ -685,6 +688,7 @@
 [_tb_end_text]
 
 [playse  volume="100"  time="1000"  buf="3"  storage="thunder-magic.mp3"  ]
+[quake  time="500"  count="3"  hmax="3"  wait="false"  vmax="1"  ]
 [tb_eval  exp="f.demon_face-=20"  name="demon_face"  cmd="-="  op="t"  val="20"  val_2="undefined"  ]
 [name_nazulva]
 
@@ -760,6 +764,7 @@
 [_tb_end_text]
 
 [playse  volume="100"  time="1000"  buf="3"  storage="thunder-magic.mp3"  ]
+[quake  time="500"  count="3"  hmax="3"  wait="false"  vmax="1"  ]
 [tb_eval  exp="f.demon_face-=50"  name="demon_face"  cmd="-="  op="t"  val="50"  val_2="undefined"  ]
 [name_nazulva]
 
@@ -910,6 +915,7 @@
 [stopbgm  time="1000"  fadeout="false"  ]
 [playse  volume="100"  time="1000"  buf="3"  storage="thunder-magic.mp3"  ]
 [chara_mod  name="天を睨む悪霊"  time="1000"  cross="true"  storage="chara/16/Nazulva-defeated.png"  ]
+[chara_hide  name="天を睨む悪霊"  time="5000"  wait="false"  ]
 [name_nazulva]
 
 [tb_start_text mode=1 ]
@@ -917,8 +923,7 @@
 何故だ…何故…私から奪って…[p]
 [_tb_end_text]
 
-[chara_hide  name="天を睨む悪霊"  time="5000"  wait="false"  ]
-[wait  time="1000"  ]
+[wait  time="2000"  ]
 [name_clear]
 
 [tb_start_text mode=1 ]
@@ -936,6 +941,7 @@
 そして風は、その塵をどこかに連れて行った。[p]
 [_tb_end_text]
 
+[stopse  time="1000"  buf="3"  fadeout="true"  ]
 [name_you]
 
 [tb_start_text mode=1 ]
@@ -946,5 +952,4 @@
 [name_clear]
 
 [tb_hide_message_window  ]
-[stopse  time="1000"  buf="3"  fadeout="true"  ]
 [jump  storage="chapter314.ks"  target=""  ]
