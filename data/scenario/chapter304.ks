@@ -3,7 +3,7 @@
 [call  storage="system/_chapter_init.ks"  target=""  ]
 [place_title text="あおぞら広場"]
 
-[playbgm  volume="50"  time="1000"  loop="true"  storage="after-school.mp3"  fadein="true"  ]
+[playbgm  volume="40"  time="1000"  loop="true"  storage="after-school.mp3"  fadein="true"  ]
 [place_bg storage="arcade-aoharu-1.png"]
 
 [name_clear]
